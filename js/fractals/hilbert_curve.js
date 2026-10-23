@@ -212,8 +212,8 @@
       get formula() { 
         return PRESETS[currentPresetIndex].formula;
       },
-      explanationUrl: "explanations/hilbert_curve.html",
       */
+      explanationUrl: "/tools/math-wonder-box/hilbert-curve.html",
     },
   };
 })(window);

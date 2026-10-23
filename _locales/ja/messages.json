@@ -1,11 +1,14 @@
 {
-  "extension_name": { "message": "数学ふしぎ箱" },
-  "extension_description": { "message": "新しいタブを、美しくリラックスできる数学アートのキャンバスに変えましょう。美しいインタラクティブな図形や、よく訪れるサイトを表示する機能を備えています。" },
+  "extension_name": { "message": "科学ふしぎ箱" },
+  "extension_description": { "message": "数学フラクタル、カオス系、物理現象の躍動する美しさを発見しよう。わかりやすい科学解説付き。" },
   "popup_mode_title": { "message": "新しいタブのモード" },
   "popup_status_checking": { "message": "現在のモードを確認中..." },
   "popup_status_chrome_active": { "message": "現在、Chrome標準の新しいタブページを使用しています。" },
-  "popup_status_math_active": { "message": "現在、「数学のミステリーボックス」の新しいタブページを使用しています。" },
+  "popup_status_math_active": { "message": "現在、「科学ふしぎ箱」の新しいタブページを使用しています。" },
   "popup_button_restore": { "message": "新しいタブページを切り替える" },
+  "popup_categories_title": { "message": "ボックスのカテゴリ" },
+  "category_math": { "message": "数学ふしぎ箱" },
+  "category_physics": { "message": "物理ふしぎ箱" },
   "newtab_title": { "message": "新しいタブ" },
   "newtab_button_chrome": { "message": "Chromeのデフォルトの新しいタブページに戻す" },
   "newtab_search_placeholder": { "message": "検索またはアドレスを入力" },
@@ -25,10 +28,10 @@
   "fractal_info": { "message": "詳細" },
   "dialog_switch_title": { "message": "新しいタブページの切り替え" },
   "dialog_switch_question": { "message": "Chromeの標準の新しいタブページを使用しますか？" },
-  "dialog_switch_copy": { "message": "切り替え後も、拡張機能のポップアップから「Math Mystery Box」に戻ることができます。" },
+  "dialog_switch_copy": { "message": "切り替え後も、拡張機能のポップアップから「科学ふしぎ箱」に戻ることができます。" },
   "dialog_cancel": { "message": "キャンセル" },
   "dialog_confirm": { "message": "Chromeの新しいタブを使用" },
-  "error_blocked_chrome_newtab": { "message": "この拡張機能のページからChromeの標準の新しいタブページを開くことがブロックされました。拡張機能のポップアップから「Math Mystery Box」に戻ることは可能です。" },
+  "error_blocked_chrome_newtab": { "message": "この拡張機能のページからChromeの標準の新しいタブページを開くことがブロックされました。拡張機能のポップアップから「科学ふしぎ箱」に戻ることは可能です。" },
   "theme_toggle_to_dark": { "message": "ダークモードに切り替え" },
   "theme_toggle_to_light": { "message": "ライトモードに切り替え" },
   "fractal_save": { "message": "保存" },
@@ -37,7 +40,6 @@
   "footer_contact_us": { "message": "お問い合わせ" },
   "footer_privacy_policy": { "message": "プライバシーポリシー" },
 
-  "aizawa_canvas_aria": { "message": "相沢アトラクタ" },
   "aizawa_eyebrow": { "message": "球状特異点アトラクタ" },
   "aizawa_title": { "message": "相沢アトラクタ" },
   "aizawa_preset_classic": { "message": "クラシック相沢" },
@@ -45,7 +47,6 @@
   "aizawa_preset_heart": { "message": "カオス・ハート" },
   "aizawa_preset_top": { "message": "トップダウン軌道" },
 
-  "apollonian_canvas_aria": { "message": "アポロニウスのガスケット" },
   "apollonian_eyebrow": { "message": "デカルトの円定理" },
   "apollonian_title": { "message": "アポロニウスのガスケット" },
   "apollonian_preset_symmetric": { "message": "高い対称性" },
@@ -61,7 +62,6 @@
   "apollonian_preset_tight": { "message": "密な充填" },
   "apollonian_preset_fine": { "message": "きめ細かいテクスチャ" },
 
-  "barnsley_canvas_aria": { "message": "バーンズリーのシダ" },
   "barnsley_eyebrow": { "message": "反復関数系" },
   "barnsley_title": { "message": "バーンズリーのシダ" },
   "barnsley_preset_classic": { "message": "クラシック" },
@@ -73,7 +73,6 @@
   "barnsley_preset_spiral": { "message": "スパイラル" },
   "barnsley_preset_maple": { "message": "カエデの葉" },
 
-  "bifurcation_canvas_aria": { "message": "分岐図" },
   "bifurcation_eyebrow": { "message": "カオス理論とロジスティック写像" },
   "bifurcation_title": { "message": "分岐図" },
   "bifurcation_preset_classic_chaos": { "message": "カオスへの古典的経路" },
@@ -88,7 +87,16 @@
   "bifurcation_preset_cubic_split": { "message": "3次関数の分岐" },
   "bifurcation_preset_henon_shadow": { "message": "3次関数の分裂" },
 
-  "chladni_canvas_aria": { "message": "クラードニ図形" },
+  "bouncing_ball_eyebrow": { "message": "剛体力学と衝突" },
+  "bouncing_ball_title": { "message": "弾むボール" },
+  "bouncing_ball_drop": { "message": "✦ 上部をクリックして投入 · ドラッグで投擲 ✦" },
+  "bouncing_ball_preset_classic": { "message": "標準重力" },
+  "bouncing_ball_preset_moon": { "message": "月面重力" },
+  "bouncing_ball_preset_mars": { "message": "火星重力" },
+  "bouncing_ball_preset_bouncy": { "message": "超弾性バウンド" },
+  "bouncing_ball_preset_zerog": { "message": "無重力浮遊" },
+  "bouncing_ball_preset_heavy": { "message": "高密度鉛球" },
+
   "chladni_eyebrow": { "message": "音響共鳴パターン" },
   "chladni_title": { "message": "クラードニ図形" },
   "chladni_preset_classic": { "message": "標準的な正方形プレート" },
@@ -97,7 +105,6 @@
   "chladni_preset_star": { "message": "星形の振動" },
   "chladni_preset_deep_sea": { "message": "深海のテクスチャ" },
 
-  "clifford_canvas_aria": { "message": "クリフォード・アトラクター" },
   "clifford_eyebrow": { "message": "動的クリフォード・アトラクター" },
   "clifford_title": { "message": "クリフォード・アトラクター" },
   "clifford_preset_feather": { "message": "クラシック・フェザー" },
@@ -119,7 +126,16 @@
   "clifford_preset_branch": { "message": "分岐する軌跡" },
   "clifford_preset_cross": { "message": "対称的な十字" },
 
-  "de_jong_canvas_aria": { "message": "デ・ヨング アトラクター" },
+  "cradle_eyebrow": { "message": "ニュートンのゆりかご · 運動量伝達" },
+  "cradle_title": { "message": "ニュートンのゆりかご" },
+  "cradle_preset_classic1": { "message": "クラシック（1個引く）" },
+  "cradle_preset_classic2": { "message": "クラシック（2個引く）" },
+  "cradle_preset_seven1": { "message": "7球（1個引く）" },
+  "cradle_preset_seven3": { "message": "7球（3個引く）" },
+  "cradle_preset_bothsides": { "message": "両端を同時に引く" },
+  "cradle_preset_lossy": { "message": "減衰するゆりかご" },
+  "cradle_preset_nine1": { "message": "9球（1個引く）" },
+
   "de_jong_eyebrow": { "message": "ダイナミック デ ヨング アトラクター" },
   "de_jong_title": { "message": "デ・ヨング アトラクター" },
   "de_jong_preset_nebula": { "message": "星雲の渦" },
@@ -135,7 +151,16 @@
   "de_jong_preset_stardust": { "message": "スターダスト オービット" },
   "de_jong_preset_feather": { "message": "織り交ぜられた羽根" },
 
-  "double_pendulum_canvas_aria": { "message": "二重振り子の軌跡" },
+  "dla_eyebrow": { "message": "DLA成長 · 拡散律速凝集" },
+  "dla_title": { "message": "DLA結晶成長" },
+  "dla_preset_snowflake": { "message": "雪の結晶" },
+  "dla_preset_coral": { "message": "サンゴ" },
+  "dla_preset_lightning": { "message": "稲妻パターン" },
+  "dla_preset_moss": { "message": "苔の群落" },
+  "dla_preset_windowfrost": { "message": "窓の霜" },
+  "dla_preset_reef": { "message": "岩礁" },
+  "dla_preset_ink": { "message": "インクの雪の結晶" },
+
   "double_pendulum_eyebrow": { "message": "カオスとハミルトン力学" },
   "double_pendulum_title": { "message": "二重振り子の軌跡" },
   "double_pendulum_energy": { "message": "全エネルギー（ドリフト検出）" },
@@ -145,7 +170,6 @@
   "double_pendulum_preset_extended": { "message": "長いアーム" },
   "double_pendulum_preset_chaos_high": { "message": "高エネルギー状態" },
 
-  "dragon_canvas_aria": { "message": "ドラゴン・フラクタル" },
   "dragon_eyebrow": { "message": "自己相似フラクタル折り畳み" },
   "dragon_title": { "message": "ドラゴン・フラクタル" },
   "dragon_preset_classic_emerald": { "message": "エメラルド・ドラゴン" },
@@ -155,7 +179,6 @@
   "dragon_preset_violet_phantom": { "message": "バイオレット・ファントム" },
   "dragon_preset_fire_serpent": { "message": "ファイア・サーペント" },
 
-  "epicycloid_canvas_aria": { "message": "エピサイクロイド／万華鏡" },
   "epicycloid_eyebrow": { "message": "スピログラフ＆エピサイクロイド" },
   "epicycloid_title": { "message": "エピサイクロイド" },
   "epicycloid_preset_cardioid": { "message": "定番のカージオイド" },
@@ -167,7 +190,6 @@
   "epicycloid_preset_dahlia": { "message": "ダリア・スタンプ" },
   "epicycloid_preset_galaxy": { "message": "渦巻銀河" },
 
-  "fibonacci_canvas_aria": { "message": "フィボナッチの黄金螺旋" },
   "fibonacci_eyebrow": { "message": "自然界の比率" },
   "fibonacci_title": { "message": "フィボナッチ螺旋の貝殻" },
   "fibonacci_preset_shell": { "message": "深海のオウムガイ" },
@@ -175,7 +197,6 @@
   "fibonacci_preset_rainbow": { "message": "虹色の正方形" },
   "fibonacci_preset_depth": { "message": "モノクロの奥行き" },
 
-  "fibonacci_tree_canvas_aria": { "message": "フィボナッチの木" },
   "fibonacci_tree_eyebrow": { "message": "再帰的成長" },
   "fibonacci_tree_title": { "message": "フィボナッチの木" },
   "fibonacci_tree_preset_golden": { "message": "黄金比の木" },
@@ -191,7 +212,25 @@
   "fibonacci_tree_preset_emerald": { "message": "エメラルドの森" },
   "fibonacci_tree_preset_frost": { "message": "霜の結晶の花" },
 
-  "gumowski_mira_canvas_aria": { "message": "Gumowski-Mira アトラクタ" },
+  "fourier_shape_eyebrow": { "message": "フーリエ描画 · 回転円の重ね合わせ" },
+  "fourier_shape_title": { "message": "フーリエ描画" },
+  "fourier_shape": { "message": "形状" },
+  "fourier_shape_star": { "message": "五芒星" },
+  "fourier_shape_heart": { "message": "ハート形" },
+  "fourier_shape_infinity": { "message": "レムニスケート(∞)" },
+  "fourier_shape_rose5": { "message": "五弁のバラ" },
+  "fourier_shape_rose4": { "message": "四弁のバラ" },
+
+  "galton_eyebrow": { "message": "ゴルトンボード · 二項分布" },
+  "galton_title": { "message": "ゴルトンボード" },
+  "galton_preset_classic": { "message": "クラシック" },
+  "galton_preset_dense": { "message": "高密度" },
+  "galton_preset_coarse": { "message": "低密度" },
+  "galton_preset_skew_left": { "message": "左に偏り" },
+  "galton_preset_skew_right": { "message": "右に偏り" },
+  "galton_preset_confetti": { "message": "紙吹雪" },
+  "galton_preset_slow": { "message": "スローモーション" },
+
   "gumowski_mira_eyebrow": { "message": "動的 Gumowski-Mira アトラクタ" },
   "gumowski_mira_title": { "message": "Gumowski-Mira アトラクタ" },
   "gumowski_mira_preset_star": { "message": "五芒星" },
@@ -207,7 +246,16 @@
   "gumowski_mira_preset_orbit": { "message": "軌道共鳴" },
   "gumowski_mira_preset_solar": { "message": "太陽フレア" },
 
-  "hilbert_canvas_aria": { "message": "ヒルベルト曲線" },
+  "harmono_eyebrow": { "message": "ハーモノ · 減衰単振動" },
+  "harmono_title": { "message": "ハーモノ" },
+  "harmono_preset_rose32": { "message": "3弁のバラ (3:2)" },
+  "harmono_preset_rose53": { "message": "5弁のバラ (5:3)" },
+  "harmono_preset_rose75": { "message": "7弁のバラ (7:5)" },
+  "harmono_preset_rose85": { "message": "密なバラ (8:5)" },
+  "harmono_preset_lace": { "message": "レース模様" },
+  "harmono_preset_gold": { "message": "金のバラ" },
+  "harmono_preset_wild": { "message": "ワイルドな密紋" },
+
   "hilbert_eyebrow": { "message": "再帰的空間充填曲線" },
   "hilbert_title": { "message": "ヒルベルト曲線" },
   "hilbert_preset_classic_circuit": { "message": "エメラルド・サーキット" },
@@ -217,7 +265,6 @@
   "hilbert_preset_violet_web": { "message": "バイオレット・ウェブ" },
   "hilbert_preset_fire_flow": { "message": "ファイア・フロー" },
 
-  "hopalong_canvas_aria": { "message": "Hopalong Attractor" },
   "hopalong_eyebrow": { "message": "Barry Martin's Hopalong" },
   "hopalong_title": { "message": "Hopalong Attractor" },
   "hopalong_preset_standard": { "message": "Classic Hopalong" },
@@ -229,7 +276,6 @@
   "hopalong_preset_vortex": { "message": "空間渦" },
   "hopalong_preset_crystal": { "message": "結晶構造" },
 
-  "ikeda_canvas_aria": { "message": "池田アトラクタ" },
   "ikeda_eyebrow": { "message": "動的池田アトラクタ" },
   "ikeda_title": { "message": "池田アトラクタ" },
   "ikeda_preset_whirlpool": { "message": "深海の渦" },
@@ -245,7 +291,6 @@
   "ikeda_preset_typhoon": { "message": "台風の目" },
   "ikeda_preset_gyre": { "message": "旋回する渦" },
 
-  "julia_canvas_aria": { "message": "ジュリア集合" },
   "julia_eyebrow": { "message": "マンデルブロ集合の内部の様子" },
   "julia_title": { "message": "ジュリア集合" },
   "julia_preset_golden": { "message": "黄金比" },
@@ -257,7 +302,6 @@
   "julia_preset_cauliflower": { "message": "フラクタル・カリフラワー" },
   "julia_preset_clouds": { "message": "サイケデリックな渦巻き" },
 
-  "koch_canvas_aria": { "message": "コッホの雪片" },
   "koch_eyebrow": { "message": "再帰的幾何学" },
   "koch_title": { "message": "コッホの雪片" },
   "koch_preset_icy": { "message": "氷の結晶" },
@@ -265,7 +309,6 @@
   "koch_preset_golden": { "message": "黄金の鱗" },
   "koch_preset_rainbow": { "message": "虹のフラクタル" },
 
-  "langtons_ant_canvas_aria": { "message": "ラングトンのアリ" },
   "langtons_ant_eyebrow": { "message": "セル・オートマトン" },
   "langtons_ant_title": { "message": "ラングトンのアリ" },
   "langtons_ant_preset_classic": { "message": "クラシック（2色）" },
@@ -274,7 +317,6 @@
   "langtons_ant_preset_diamond": { "message": "拡大するダイヤモンド" },
   "langtons_ant_preset_multi": { "message": "多色パス" },
 
-  "levy_canvas_aria": { "message": "レヴィC曲線" },
   "levy_eyebrow": { "message": "再帰的に折り畳まれるフラクタル" },
   "levy_title": { "message": "レヴィC曲線" },
   "levy_preset_icy": { "message": "氷の羽の軌跡" },
@@ -287,7 +329,15 @@
   "levy_preset_twisted_dragon": { "message": "ねじれた龍" },
   "levy_preset_kaleidoscope_bloom": { "message": "万華鏡の開花" },
 
-  "lissajous_canvas_aria": { "message": "リサージュ曲線" },
+  "licht_eyebrow": { "message": "リヒテンベルグ図・誘電破壊" },
+  "licht_title": { "message": "リヒテンベルク図" },
+  "licht_preset_starburst_fine": { "message": "ファインスターバースト" },
+  "licht_preset_starburst_thick": { "message": "太いスターバースト" },
+  "licht_preset_strike_fine": { "message": "ファインストライク" },
+  "licht_preset_strike_thick": { "message": "太いストライク" },
+  "licht_preset_mossy": { "message": "苔状の排出" },
+  "licht_preset_ink": { "message": "インク スターバースト" },
+
   "lissajous_eyebrow": { "message": "調和振動" },
   "lissajous_title": { "message": "リサージュ曲線" },
   "lissajous_preset_classic": { "message": "調和のバランス" },
@@ -298,7 +348,6 @@
   "lissajous_preset_lattice": { "message": "調和の格子" },
   "lissajous_preset_weave": { "message": "星の織り目" },
 
-  "lorenz_canvas_aria": { "message": "ローレンツ・アトラクタ" },
   "lorenz_eyebrow": { "message": "バタフライ・エフェクト" },
   "lorenz_title": { "message": "ローレンツ・アトラクタ" },
   "lorenz_preset_classic": { "message": "クラシック・バタフライ" },
@@ -308,11 +357,19 @@
   "lorenz_preset_storm": { "message": "高エネルギーの嵐" },
   "lorenz_preset_galaxy": { "message": "連星系" },
 
-  "mandelbrot_canvas_aria": { "message": "マンデルブロ集合" },
+  "magnet_eyebrow": { "message": "磁気振り子フラクタル · カオスと吸引領域" },
+  "magnet_title": { "message": "磁気振り子フラクタル" },
+  "magnet_preset_triangle": { "message": "3つの磁石" },
+  "magnet_preset_square": { "message": "4つの磁石" },
+  "magnet_preset_pentagon": { "message": "5つの磁石" },
+  "magnet_preset_hexagon": { "message": "6つの磁石" },
+  "magnet_preset_calm": { "message": "穏やか（強い減衰）" },
+  "magnet_preset_wild": { "message": "激しい（弱い減衰）" },
+  "magnet_preset_mono": { "message": "モノクロ3磁石" },
+
   "mandelbrot_eyebrow": { "message": "シンプルなマンデルブロ集合" },
   "mandelbrot_title": { "message": "マンデルブロ" },
 
-  "newton_canvas_aria": { "message": "ニュートン・フラクタル" },
   "newton_eyebrow": { "message": "根を求める反復計算" },
   "newton_title": { "message": "ニュートン・フラクタル" },
   "newton_preset_classic": { "message": "標準的な根" },
@@ -324,9 +381,8 @@
   "newton_preset_transcendental": { "message": "正弦波" },
   "newton_preset_inverted": { "message": "反転した深度" },
 
-  "noise_title": { "message": "ノイズ・フローフィールド" },
   "noise_eyebrow": { "message": "ジェネレーティブ・アート" },
-  "noise_canvas_aria": { "message": "ノイズ・フローフィールド" },
+  "noise_title": { "message": "ノイズ・フローフィールド" },
   "noise_preset_nebula": { "message": "星雲" },
   "noise_preset_wind": { "message": "強風" },
   "noise_preset_vortex": { "message": "深海の渦" },
@@ -336,7 +392,16 @@
   "noise_preset_turbulence": { "message": "カオスな乱気流" },
   "noise_preset_aurora": { "message": "オーロラ" },
 
-  "penrose_canvas_aria": { "message": "ペンローズ・タイリング" },
+  "pendulum_wave_eyebrow": { "message": "振り子波 · 単振り子" },
+  "pendulum_wave_title": { "message": "振り子波" },
+  "pendulum_wave_preset_classic": { "message": "クラシック" },
+  "pendulum_wave_preset_ribbon": { "message": "リボン" },
+  "pendulum_wave_preset_hanging": { "message": "吊り下げ振り子" },
+  "pendulum_wave_preset_sparse": { "message": "疎影" },
+  "pendulum_wave_preset_slow": { "message": "スローウェーブ" },
+  "pendulum_wave_preset_aurora": { "message": "オーロラ" },
+  "pendulum_wave_preset_dense": { "message": "密織り" },
+
   "penrose_eyebrow": { "message": "非周期タイリング" },
   "penrose_title": { "message": "ペンローズ・タイリング" },
   "penrose_preset_classic": { "message": "クラシック・ゴールド＆ブルー" },
@@ -351,7 +416,6 @@
   "penrose_preset_breathing": { "message": "呼吸する光" },
   "penrose_preset_kaleidoscope": { "message": "万華鏡" },
 
-  "phyllotaxis_canvas_aria": { "message": "フィボナッチ葉序" },
   "phyllotaxis_eyebrow": { "message": "数理植物学" },
   "phyllotaxis_title": { "message": "フィボナッチ葉序" },
   "phyllotaxis_preset_seed": { "message": "ゆっくり育つヒマワリ" },
@@ -364,7 +428,6 @@
   "phyllotaxis_preset_ripple": { "message": "モアレの波紋" },
   "phyllotaxis_preset_cloud": { "message": "量子雲" },
 
-  "pythagoras_canvas_aria": { "message": "ピタゴラスの木" },
   "pythagoras_eyebrow": { "message": "再帰的幾何学" },
   "pythagoras_title": { "message": "ピタゴラスの木" },
   "pythagoras_preset_classic": { "message": "シンメトリーの森" },
@@ -375,7 +438,6 @@
   "pythagoras_preset_ocean": { "message": "深海の青" },
   "pythagoras_preset_fire": { "message": "燃え盛る炎" },
 
-  "rd_canvas_aria": { "message": "反応拡散系" },
   "rd_eyebrow": { "message": "パターン形成" },
   "rd_title": { "message": "反応拡散系" },
   "rd_preset_coral": { "message": "成長：サンゴ" },
@@ -384,7 +446,6 @@
   "rd_preset_spots": { "message": "形状：斑点" },
   "rd_preset_unstable": { "message": "カオス：不安定" },
 
-  "rose_canvas_aria": { "message": "バラ曲線 / マウラー・ローズ" },
   "rose_eyebrow": { "message": "極座標サイン曲線とマウラー・ローズ" },
   "rose_title": { "message": "バラ曲線" },
   "rose_preset_trifolium": { "message": "標準的な3弁のバラ" },
@@ -396,7 +457,6 @@
   "rose_preset_interlaced_bloom": { "message": "インターレース・ブルーム" },
   "rose_preset_lace_flower": { "message": "レース・フラワー" },
 
-  "sierpinski_canvas_aria": { "message": "シェルピンスキーのカーペット" },
   "sierpinski_eyebrow": { "message": "再帰的な正方形の分割" },
   "sierpinski_title": { "message": "シェルピンスキーのカーペット" },
   "sierpinski_preset_classic_gold": { "message": "ゴールデン・マトリックス" },
@@ -406,7 +466,6 @@
   "sierpinski_preset_fire_matrix": { "message": "ファイア・マトリックス" },
   "sierpinski_preset_violet_lattice": { "message": "バイオレット・ラティス" },
 
-  "sierpinski_tri_canvas_aria": { "message": "シェルピンスキーの三角形" },
   "sierpinski_tri_eyebrow": { "message": "再帰的な三角形の分割" },
   "sierpinski_tri_title": { "message": "シェルピンスキーの三角形" },
   "sierpinski_tri_preset_golden": { "message": "黄金のピラミッド" },
@@ -416,7 +475,6 @@
   "sierpinski_tri_preset_fire": { "message": "炎の頂" },
   "sierpinski_tri_preset_violet": { "message": "紫のプリズム" },
 
-  "spirograph_canvas_aria": { "message": "スピログラフ（内トロコイド）" },
   "spirograph_eyebrow": { "message": "幾何学的スピログラフ" },
   "spirograph_title": { "message": "スピログラフ" },
   "spirograph_preset_classic_star": { "message": "クラシック・スター" },
@@ -428,11 +486,31 @@
   "spirograph_preset_fire_blossom": { "message": "ファイア・ブロッサム" },
   "spirograph_preset_violet_vortex": { "message": "バイオレット・ボルテックス" },
 
-  "voronoi_canvas_aria": { "message": "ボロノイ図" },
+  "three_body_eyebrow": { "message": "三体問題 · 万有引力" },
+  "three_body_title": { "message": "三体問題" },
+  "three_body_preset_figure8": { "message": "8の字軌道" },
+  "three_body_preset_butterfly": { "message": "蝶" },
+  "three_body_preset_moth": { "message": "蛾" },
+  "three_body_preset_yinyang": { "message": "陰陽" },
+  "three_body_preset_dragonfly": { "message": "トンボ" },
+  "three_body_preset_lagrange": { "message": "ラグランジュ三角" },
+  "three_body_preset_pythagorean": { "message": "ピタゴラス三体" },
+  "three_body_preset_chaos": { "message": "ランダムな初期値" },
+
   "voronoi_eyebrow": { "message": "空間分割" },
   "voronoi_title": { "message": "ボロノイ図" },
   "voronoi_preset_mosaic": { "message": "クラシックなモザイク" },
   "voronoi_preset_cellular": { "message": "細胞状構造" },
   "voronoi_preset_nodes": { "message": "ネットワークノード" },
-  "voronoi_preset_shards": { "message": "プリズム状の破片" }
+  "voronoi_preset_shards": { "message": "プリズム状の破片" },
+
+  "wave_eyebrow": { "message": "波の干渉・波源の重ね合わせ" },
+  "wave_title": { "message": "波の干渉" },
+  "wave_preset_pair": { "message": "標準的な2波源" },
+  "wave_preset_widepair": { "message": "広間隔の2波源" },
+  "wave_preset_trio": { "message": "3波源" },
+  "wave_preset_quad": { "message": "4波源" },
+  "wave_preset_ember": { "message": "「残り火」の2波源" },
+  "wave_preset_diverging": { "message": "赤青対比の2波源" },
+  "wave_preset_slowtrio": { "message": "低速の3波源" }
 }

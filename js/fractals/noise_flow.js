@@ -154,7 +154,7 @@
       reset,
       get currentNameKey() { return activePreset.nameKey; },
       formula: "v = ∇ × Noise(x, y)",
-      // explanationUrl: "explanations/noise_flow.html"
+      explanationUrl: "/tools/math-wonder-box/noise-flow.html",
     }
   };
 })(window);

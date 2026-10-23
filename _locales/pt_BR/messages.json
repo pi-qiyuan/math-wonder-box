@@ -1,11 +1,14 @@
 {
-  "extension_name": { "message": "Caixa de Maravilhas Matemáticas" },
-  "extension_description": { "message": "Arte matemática interativa e relaxamento na sua nova guia. Mantém os atalhos para os seus sites top." },
+  "extension_name": { "message": "Caixa de Maravilhas Científicas" },
+  "extension_description": { "message": "Explore a beleza dinâmica dos fractais matemáticos, dos sistemas caóticos e dos fenômenos físicos, com explicações científicas fáceis de entender." },
   "popup_mode_title": { "message": "Modo da Nova Aba" },
   "popup_status_checking": { "message": "Verificando o modo atual..." },
   "popup_status_chrome_active": { "message": "Usando atualmente a página de nova aba padrão do Chrome." },
-  "popup_status_math_active": { "message": "Usando atualmente a página de nova aba 'Math Mystery Box'." },
+  "popup_status_math_active": { "message": "Usando atualmente a página de nova aba 'Caixa de Maravilhas Científicas'." },
   "popup_button_restore": { "message": "Mudar para a minha página de nova aba" },
+  "popup_categories_title": { "message": "Categorias da Caixa Mágica" },
+  "category_math": { "message": "Caixa de Maravilhas Matemáticas" },
+  "category_physics": { "message": "Caixa de Maravilhas da Física" },
   "newtab_title": { "message": "Nova Aba" },
   "newtab_button_chrome": { "message": "Restaurar a página de nova aba padrão do Chrome" },
   "newtab_search_placeholder": { "message": "Pesquisar ou digitar endereço" },
@@ -25,10 +28,10 @@
   "fractal_info": { "message": "Saiba mais" },
   "dialog_switch_title": { "message": "Alternar página de nova guia" },
   "dialog_switch_question": { "message": "Usar a página de nova guia padrão do Chrome?" },
-  "dialog_switch_copy": { "message": "Após alternar, você pode retornar ao Math Mystery Box pelo pop-up da extensão." },
+  "dialog_switch_copy": { "message": "Após alternar, você pode retornar ao Caixa de Maravilhas Científicas pelo pop-up da extensão." },
   "dialog_cancel": { "message": "Cancelar" },
   "dialog_confirm": { "message": "Usar nova guia do Chrome" },
-  "error_blocked_chrome_newtab": { "message": "O Chrome bloqueou a abertura da sua página de nova guia padrão a partir desta página da extensão. Você ainda pode retornar ao Math Mystery Box pelo pop-up da extensão." },
+  "error_blocked_chrome_newtab": { "message": "O Chrome bloqueou a abertura da sua página de nova guia padrão a partir desta página da extensão. Você ainda pode retornar ao Caixa de Maravilhas Científicas pelo pop-up da extensão." },
   "theme_toggle_to_dark": { "message": "Alternar para o modo escuro" },
   "theme_toggle_to_light": { "message": "Alternar para o modo claro" },
   "fractal_save": { "message": "Salvar" },
@@ -37,7 +40,6 @@
   "footer_contact_us": { "message": "Fale conosco" },
   "footer_privacy_policy": { "message": "Política de privacidade" },
 
-  "aizawa_canvas_aria": { "message": "Atrator de Aizawa" },
   "aizawa_eyebrow": { "message": "Atrator de Singularidade Esférica" },
   "aizawa_title": { "message": "Atrator de Aizawa" },
   "aizawa_preset_classic": { "message": "Aizawa Clássico" },
@@ -45,7 +47,6 @@
   "aizawa_preset_heart": { "message": "Coração Caótico" },
   "aizawa_preset_top": { "message": "Órbita de Cima para Baixo" },
 
-  "apollonian_canvas_aria": { "message": "Empacotamento de Apolônio" },
   "apollonian_eyebrow": { "message": "Teorema dos Círculos de Descartes" },
   "apollonian_title": { "message": "Empacotamento de Apolônio" },
   "apollonian_preset_symmetric": { "message": "Altamente Simétrico" },
@@ -61,7 +62,6 @@
   "apollonian_preset_tight": { "message": "Empacotamento Justo" },
   "apollonian_preset_fine": { "message": "Textura Fina" },
 
-  "barnsley_canvas_aria": { "message": "Samambaia de Barnsley" },
   "barnsley_eyebrow": { "message": "Sistema de Funções Iteradas" },
   "barnsley_title": { "message": "Samambaia de Barnsley" },
   "barnsley_preset_classic": { "message": "Clássica" },
@@ -73,7 +73,6 @@
   "barnsley_preset_spiral": { "message": "Espiral" },
   "barnsley_preset_maple": { "message": "Folha de bordo" },
 
-  "bifurcation_canvas_aria": { "message": "Diagrama de bifurcação" },
   "bifurcation_eyebrow": { "message": "Teoria do caos e mapas logísticos" },
   "bifurcation_title": { "message": "Diagrama de bifurcação" },
   "bifurcation_preset_classic_chaos": { "message": "Caminho clássico para o caos" },
@@ -88,7 +87,16 @@
   "bifurcation_preset_cubic_split": { "message": "Bifurcação cúbica" },
   "bifurcation_preset_henon_shadow": { "message": "Divisão cúbica" },
 
-  "chladni_canvas_aria": { "message": "Figuras de Chladni" },
+  "bouncing_ball_eyebrow": { "message": "Mecânica dos corpos rígidos e colisões" },
+  "bouncing_ball_title": { "message": "Bolas saltitantes" },
+  "bouncing_ball_drop": { "message": "✦ Clique no topo para soltar bolas · Arraste para arremessar ✦" },
+  "bouncing_ball_preset_classic": { "message": "Gravidade clássica" },
+  "bouncing_ball_preset_moon": { "message": "Gravidade lunar" },
+  "bouncing_ball_preset_mars": { "message": "Gravidade marciana" },
+  "bouncing_ball_preset_bouncy": { "message": "Super saltitante" },
+  "bouncing_ball_preset_zerog": { "message": "Gravidade zero" },
+  "bouncing_ball_preset_heavy": { "message": "Chumbo pesado" },
+
   "chladni_eyebrow": { "message": "Padrões de ressonância acústica" },
   "chladni_title": { "message": "Figuras de Chladni" },
   "chladni_preset_classic": { "message": "Placa quadrada clássica" },
@@ -97,7 +105,6 @@
   "chladni_preset_star": { "message": "Vibração em forma de estrela" },
   "chladni_preset_deep_sea": { "message": "Textura de mar profundo" },
 
-  "clifford_canvas_aria": { "message": "Atrator de Clifford" },
   "clifford_eyebrow": { "message": "Atrator de Clifford Dinâmico" },
   "clifford_title": { "message": "Atrator de Clifford" },
   "clifford_preset_feather": { "message": "Pena Clássica" },
@@ -119,7 +126,16 @@
   "clifford_preset_branch": { "message": "Caminho Ramificado" },
   "clifford_preset_cross": { "message": "Cruz Simétrica" },
 
-  "de_jong_canvas_aria": { "message": "Atrator De Jong" },
+  "cradle_eyebrow": { "message": "Pêndulo de Newton · Transferência de Momento" },
+  "cradle_title": { "message": "Pêndulo de Newton" },
+  "cradle_preset_classic1": { "message": "Clássico (Puxar 1)" },
+  "cradle_preset_classic2": { "message": "Clássico (Puxar 2)" },
+  "cradle_preset_seven1": { "message": "Sete bolas (Puxar 1)" },
+  "cradle_preset_seven3": { "message": "Sete bolas (Puxar 3)" },
+  "cradle_preset_bothsides": { "message": "Puxar de ambos os lados" },
+  "cradle_preset_lossy": { "message": "Pêndulo amortecido" },
+  "cradle_preset_nine1": { "message": "Nove bolas (Puxar 1)" },
+
   "de_jong_eyebrow": { "message": "Atrator De Jong Dinâmico" },
   "de_jong_title": { "message": "Atrator De Jong" },
   "de_jong_preset_nebula": { "message": "Vórtice Nebulosa" },
@@ -135,7 +151,16 @@
   "de_jong_preset_stardust": { "message": "Órbita Stardust" },
   "de_jong_preset_feather": { "message": "Penas entrelaçadas" },
 
-  "double_pendulum_canvas_aria": { "message": "Trajetória do Pêndulo Duplo" },
+  "dla_eyebrow": { "message": "Crescimento DLA · Agregação Limitada por Difusão" },
+  "dla_title": { "message": "Crescimento de Cristal DLA" },
+  "dla_preset_snowflake": { "message": "Floco de Neve" },
+  "dla_preset_coral": { "message": "Coral" },
+  "dla_preset_lightning": { "message": "Padrão de Relâmpago" },
+  "dla_preset_moss": { "message": "Aglomerado de Musgo" },
+  "dla_preset_windowfrost": { "message": "Geada em Janela" },
+  "dla_preset_reef": { "message": "Recife" },
+  "dla_preset_ink": { "message": "Floco de Neve de Tinta" },
+
   "double_pendulum_eyebrow": { "message": "Caos e Mecânica Hamiltoniana" },
   "double_pendulum_title": { "message": "Trajetória do Pêndulo Duplo" },
   "double_pendulum_energy": { "message": "Energia Total (Detecção de Desvio)" },
@@ -145,7 +170,6 @@
   "double_pendulum_preset_extended": { "message": "Braços Estendidos" },
   "double_pendulum_preset_chaos_high": { "message": "Estado de Alta Energia" },
 
-  "dragon_canvas_aria": { "message": "Fractal Dragão" },
   "dragon_eyebrow": { "message": "Dobradura fractal autossemelhante" },
   "dragon_title": { "message": "Fractal Dragão" },
   "dragon_preset_classic_emerald": { "message": "Dragão Esmeralda" },
@@ -155,7 +179,6 @@
   "dragon_preset_violet_phantom": { "message": "Fantasma Violeta" },
   "dragon_preset_fire_serpent": { "message": "Serpente de Fogo" },
 
-  "epicycloid_canvas_aria": { "message": "Epicicloide/Caleidoscópio" },
   "epicycloid_eyebrow": { "message": "Espirógrafo e Epicicloide" },
   "epicycloid_title": { "message": "Epicicloide" },
   "epicycloid_preset_cardioid": { "message": "Cardioide Clássica" },
@@ -167,7 +190,6 @@
   "epicycloid_preset_dahlia": { "message": "Estampa de Dália" },
   "epicycloid_preset_galaxy": { "message": "Galáxia Espiral" },
 
-  "fibonacci_canvas_aria": { "message": "Espiral Dourada Fibonacci" },
   "fibonacci_eyebrow": { "message": "Proporções da natureza" },
   "fibonacci_title": { "message": "Concha espiral de Fibonacci" },
   "fibonacci_preset_shell": { "message": "Deep Sea Nautilus" },
@@ -175,7 +197,6 @@
   "fibonacci_preset_rainbow": { "message": "Quadrado Arco-Íris" },
   "fibonacci_preset_profundidade": { "message": "Profundidade monocromática" },
 
-  "fibonacci_tree_canvas_aria": { "message": "Árvore Fibonacci" },
   "fibonacci_tree_eyebrow": { "message": "Crescimento Recursivo" },
   "fibonacci_tree_title": { "message": "Árvore de Fibonacci" },
   "fibonacci_tree_preset_golden": { "message": "Árvore da Proporção Áurea" },
@@ -191,7 +212,25 @@
   "fibonacci_tree_preset_emerald": { "message": "Floresta de Esmeralda" },
   "fibonacci_tree_preset_frost": { "message": "Flor de Cristal de Geada" },
 
-  "gumowski_mira_canvas_aria": { "message": "Atrator de Gumowski-Mira" },
+  "fourier_shape_eyebrow": { "message": "Desenho de Fourier · Sobreposição de Rodas Giratórias" },
+  "fourier_shape_title": { "message": "Desenho de Fourier" },
+  "fourier_shape": { "message": "Forma" },
+  "fourier_shape_star": { "message": "Estrela de cinco pontas" },
+  "fourier_shape_heart": { "message": "Coração" },
+  "fourier_shape_infinity": { "message": "Lemniscata (∞)" },
+  "fourier_shape_rose5": { "message": "Rosa de cinco pétalas" },
+  "fourier_shape_rose4": { "message": "Rosa de quatro pétalas" },
+
+  "galton_eyebrow": { "message": "Prancha de Galton · Distribuição Binomial" },
+  "galton_title": { "message": "Prancha de Galton" },
+  "galton_preset_classic": { "message": "Clássico" },
+  "galton_preset_dense": { "message": "Pinos Densos" },
+  "galton_preset_coarse": { "message": "Pinos Esparsos" },
+  "galton_preset_skew_left": { "message": "Assimétrico à Esquerda" },
+  "galton_preset_skew_right": { "message": "Assimétrico à Direita" },
+  "galton_preset_confetti": { "message": "Confete" },
+  "galton_preset_slow": { "message": "Câmera Lenta" },
+
   "gumowski_mira_eyebrow": { "message": "Atrator Dinâmico de Gumowski-Mira" },
   "gumowski_mira_title": { "message": "Atrator de Gumowski-Mira" },
   "gumowski_mira_preset_star": { "message": "Estrela de Cinco Pontas" },
@@ -207,7 +246,16 @@
   "gumowski_mira_preset_orbit": { "message": "Ressonância Orbital" },
   "gumowski_mira_preset_solar": { "message": "Erupção Solar" },
 
-  "hilbert_canvas_aria": { "message": "Curva de Hilbert" },
+  "harmono_eyebrow": { "message": "Harmono · Movimento Harmônico Simples Amortecido" },
+  "harmono_title": { "message": "Harmono" },
+  "harmono_preset_rose32": { "message": "Rosa de 3 Pétalas (3:2)" },
+  "harmono_preset_rose53": { "message": "Rosa de 5 Pétalas (5:3)" },
+  "harmono_preset_rose75": { "message": "Rosa de 7 Pétalas (7:5)" },
+  "harmono_preset_rose85": { "message": "Rosa Densa (8:5)" },
+  "harmono_preset_lace": { "message": "Padrão de Renda" },
+  "harmono_preset_gold": { "message": "Rosa Dourada" },
+  "harmono_preset_wild": { "message": "Selvagem e Densa" },
+
   "hilbert_eyebrow": { "message": "Curva recursiva de preenchimento de espaço" },
   "hilbert_title": { "message": "Curva de Hilbert" },
   "hilbert_preset_classic_circuit": { "message": "Circuito Esmeralda" },
@@ -217,7 +265,6 @@
   "hilbert_preset_violet_web": { "message": "Teia Violeta" },
   "hilbert_preset_fire_flow": { "message": "Fluxo de Fogo" },
 
-  "hopalong_canvas_aria": { "message": "Atrator Hopalong" },
   "hopalong_eyebrow": { "message": "Hopalong de Barry Martin" },
   "hopalong_title": { "message": "Atrator Hopalong" },
   "hopalong_preset_standard": { "message": "Hopalong Clássico" },
@@ -229,7 +276,6 @@
   "hopalong_preset_vortex": { "message": "Vórtice Espacial" },
   "hopalong_preset_crystal": { "message": "Estrutura de Cristal" },
 
-  "ikeda_canvas_aria": { "message": "Atrator de Ikeda" },
   "ikeda_eyebrow": { "message": "Atrator de Ikeda Dinâmico" },
   "ikeda_title": { "message": "Atrator de Ikeda" },
   "ikeda_preset_whirlpool": { "message": "Redemoinho das Profundezas" },
@@ -245,7 +291,6 @@
   "ikeda_preset_typhoon": { "message": "Olho do Tufão" },
   "ikeda_preset_gyre": { "message": "Giro Circulante" },
 
-  "julia_canvas_aria": { "message": "Conjunto de Julia" },
   "julia_eyebrow": { "message": "Uma visão interna do conjunto de Mandelbrot" },
   "julia_title": { "message": "Conjunto de Julia" },
   "julia_preset_golden": { "message": "Proporção Áurea" },
@@ -257,7 +302,6 @@
   "julia_preset_cauliflower": { "message": "Fractal Couve-flor" },
   "julia_preset_clouds": { "message": "Redemoinhos Psicodélicos" },
 
-  "koch_canvas_aria": { "message": "Floco de Neve de Koch" },
   "koch_eyebrow": { "message": "Geometria Recursiva" },
   "koch_title": { "message": "Floco de Neve de Koch" },
   "koch_preset_icy": { "message": "Cristal Gelado" },
@@ -265,7 +309,6 @@
   "koch_preset_golden": { "message": "Escamas Douradas" },
   "koch_preset_rainbow": { "message": "Fractal Arco-íris" },
 
-  "langtons_ant_canvas_aria": { "message": "Formiga de Langton" },
   "langtons_ant_eyebrow": { "message": "Autômato Celular" },
   "langtons_ant_title": { "message": "Formiga de Langton" },
   "langtons_ant_preset_classic": { "message": "Clássico Binário" },
@@ -274,7 +317,6 @@
   "langtons_ant_preset_diamond": { "message": "Diamante em Expansão" },
   "langtons_ant_preset_multi": { "message": "Caminho Multicolorido" },
 
-  "levy_canvas_aria": { "message": "Curva C de Lévy" },
   "levy_eyebrow": { "message": "Fractal de dobramento recursivo" },
   "levy_title": { "message": "Curva C de Lévy" },
   "levy_preset_icy": { "message": "Rastro de Pena Gelada" },
@@ -287,7 +329,15 @@
   "levy_preset_twisted_dragon": { "message": "Dragão Retorcido" },
   "levy_preset_kaleidoscope_bloom": { "message": "Floração de Caleidoscópio" },
 
-  "lissajous_canvas_aria": { "message": "Curva de Lissajous" },
+  "licht_eyebrow": { "message": "Figura de Lichtenberg · Ruptura Dielétrica" },
+  "licht_title": { "message": "Figura de Lichtenberg" },
+  "licht_preset_starburst_fine": { "message": "Explosão Estelar Fina" },
+  "licht_preset_starburst_thick": { "message": "Explosão Estelar Espessa" },
+  "licht_preset_strike_fine": { "message": "Descarga Fina" },
+  "licht_preset_strike_thick": { "message": "Descarga Espessa" },
+  "licht_preset_mossy": { "message": "Descarga Musgosa" },
+  "licht_preset_ink": { "message": "Explosão Estelar de Tinta" },
+
   "lissajous_eyebrow": { "message": "Oscilação Harmônica" },
   "lissajous_title": { "message": "Curva de Lissajous" },
   "lissajous_preset_classic": { "message": "Equilíbrio Harmônico" },
@@ -298,7 +348,6 @@
   "lissajous_preset_lattice": { "message": "Grade Harmônica" },
   "lissajous_preset_weave": { "message": "Entrelaçamento Estelar" },
 
-  "lorenz_canvas_aria": { "message": "Atrator de Lorenz" },
   "lorenz_eyebrow": { "message": "Efeito Borboleta" },
   "lorenz_title": { "message": "Atrator de Lorenz" },
   "lorenz_preset_classic": { "message": "Borboleta Clássica" },
@@ -308,11 +357,19 @@
   "lorenz_preset_storm": { "message": "Tempestade de Alta Energia" },
   "lorenz_preset_galaxy": { "message": "Sistema Estelar Binário" },
 
-  "mandelbrot_canvas_aria": { "message": "Conjunto de Mandelbrot" },
+  "magnet_eyebrow": { "message": "Fractais do Pêndulo Magnético: Caos e Bacias de Atração" },
+  "magnet_title": { "message": "Fractais do Pêndulo Magnético" },
+  "magnet_preset_triangle": { "message": "Três Ímãs" },
+  "magnet_preset_square": { "message": "Quatro Ímãs" },
+  "magnet_preset_pentagon": { "message": "Cinco Ímãs" },
+  "magnet_preset_hexagon": { "message": "Seis Ímãs" },
+  "magnet_preset_calm": { "message": "Calmo (Amortecimento Forte)" },
+  "magnet_preset_wild": { "message": "Agitado (Amortecimento Fraco)" },
+  "magnet_preset_mono": { "message": "Três Ímãs Monocromáticos" },
+
   "mandelbrot_eyebrow": { "message": "Conjunto de Mandelbrot simples" },
   "mandelbrot_title": { "message": "Mandelbrot" },
 
-  "newton_canvas_aria": { "message": "Fractal de Newton" },
   "newton_eyebrow": { "message": "Iteração de busca de raízes" },
   "newton_title": { "message": "Fractal de Newton" },
   "newton_preset_classic": { "message": "Raízes clássicas" },
@@ -324,9 +381,8 @@
   "newton_preset_transcendental": { "message": "Ondas senoidais" },
   "newton_preset_inverted": { "message": "Profundidade invertida" },
 
-  "noise_title": { "message": "Campo de Fluxo de Ruído" },
   "noise_eyebrow": { "message": "Arte Generativa" },
-  "noise_canvas_aria": { "message": "Campo de Fluxo de Ruído" },
+  "noise_title": { "message": "Campo de Fluxo de Ruído" },
   "noise_preset_nebula": { "message": "Nebulosa" },
   "noise_preset_wind": { "message": "Vendaval" },
   "noise_preset_vortex": { "message": "Vórtice Abissal" },
@@ -336,7 +392,16 @@
   "noise_preset_turbulence": { "message": "Turbulência Caótica" },
   "noise_preset_aurora": { "message": "Aurora Polar" },
 
-  "penrose_canvas_aria": { "message": "Mosaico de Penrose" },
+  "pendulum_wave_eyebrow": { "message": "Onda de Pêndulos · Pêndulo Simples" },
+  "pendulum_wave_title": { "message": "Onda de Pêndulos" },
+  "pendulum_wave_preset_classic": { "message": "Onda de Pêndulos Clássica" },
+  "pendulum_wave_preset_ribbon": { "message": "Fita" },
+  "pendulum_wave_preset_hanging": { "message": "Pêndulos Suspensos" },
+  "pendulum_wave_preset_sparse": { "message": "Esparso" },
+  "pendulum_wave_preset_slow": { "message": "Onda Lenta" },
+  "pendulum_wave_preset_aurora": { "message": "Pêndulo Aurora" },
+  "pendulum_wave_preset_dense": { "message": "Trama Densa" },
+
   "penrose_eyebrow": { "message": "Mosaico Aperiódico" },
   "penrose_title": { "message": "Mosaico de Penrose" },
   "penrose_preset_classic": { "message": "Clássico Dourado e Azul" },
@@ -351,7 +416,6 @@
   "penrose_preset_breathing": { "message": "Luz Pulsante" },
   "penrose_preset_kaleidoscope": { "message": "Caleidoscópio" },
 
-  "phyllotaxis_canvas_aria": { "message": "Filotaxia de Fibonacci" },
   "phyllotaxis_eyebrow": { "message": "Botânica Matemática" },
   "phyllotaxis_title": { "message": "Filotaxia de Fibonacci" },
   "phyllotaxis_preset_seed": { "message": "Girassol de Crescimento Lento" },
@@ -364,7 +428,6 @@
   "phyllotaxis_preset_ripple": { "message": "Ondulação Moiré" },
   "phyllotaxis_preset_cloud": { "message": "Nuvem Quântica" },
 
-  "pythagoras_canvas_aria": { "message": "Árvore de Pitágoras" },
   "pythagoras_eyebrow": { "message": "Geometria Recursiva" },
   "pythagoras_title": { "message": "Árvore de Pitágoras" },
   "pythagoras_preset_classic": { "message": "Floresta Simétrica" },
@@ -375,7 +438,6 @@
   "pythagoras_preset_ocean": { "message": "Azul Profundo do Oceano" },
   "pythagoras_preset_fire": { "message": "Fogo Ardente" },
 
-  "rd_canvas_aria": { "message": "Sistema de Reação-Difusão" },
   "rd_eyebrow": { "message": "Formação de Padrões" },
   "rd_title": { "message": "Sistema de Reação-Difusão" },
   "rd_preset_coral": { "message": "Crescimento: Coral" },
@@ -384,7 +446,6 @@
   "rd_preset_spots": { "message": "Forma: Manchas" },
   "rd_preset_unstable": { "message": "Caos: Instável" },
 
-  "rose_canvas_aria": { "message": "Curva Rosa / Rosa de Maurer" },
   "rose_eyebrow": { "message": "Seno Polar e Rosa de Maurer" },
   "rose_title": { "message": "Curva Rosa" },
   "rose_preset_trifolium": { "message": "Rosa Clássica de Três Pétalas" },
@@ -396,7 +457,6 @@
   "rose_preset_interlaced_bloom": { "message": "Flor Entrelaçada" },
   "rose_preset_lace_flower": { "message": "Flor de Renda" },
 
-  "sierpinski_canvas_aria": { "message": "Tapete de Sierpinski" },
   "sierpinski_eyebrow": { "message": "Subdivisão Recursiva de Quadrados" },
   "sierpinski_title": { "message": "Tapete de Sierpinski" },
   "sierpinski_preset_classic_gold": { "message": "Matriz Dourada" },
@@ -406,7 +466,6 @@
   "sierpinski_preset_fire_matrix": { "message": "Matriz de Fogo" },
   "sierpinski_preset_violet_lattice": { "message": "Treliça Violeta" },
 
-  "sierpinski_tri_canvas_aria": { "message": "Triângulo de Sierpinski" },
   "sierpinski_tri_eyebrow": { "message": "Subdivisão Recursiva de Triângulos" },
   "sierpinski_tri_title": { "message": "Triângulo de Sierpinski" },
   "sierpinski_tri_preset_golden": { "message": "Pirâmide Dourada" },
@@ -416,7 +475,6 @@
   "sierpinski_tri_preset_fire": { "message": "Cume Flamejante" },
   "sierpinski_tri_preset_violet": { "message": "Prisma Violeta" },
 
-  "spirograph_canvas_aria": { "message": "Espirógrafo (Hipotrocoide)" },
   "spirograph_eyebrow": { "message": "Espirógrafo Geométrico" },
   "spirograph_title": { "message": "Espirógrafo" },
   "spirograph_preset_classic_star": { "message": "Estrela Clássica" },
@@ -428,11 +486,31 @@
   "spirograph_preset_fire_blossom": { "message": "Flor de Fogo" },
   "spirograph_preset_violet_vortex": { "message": "Vórtice Violeta" },
 
-  "voronoi_canvas_aria": { "message": "Diagrama de Voronoi" },
+  "three_body_eyebrow": { "message": "Problema dos Três Corpos · Gravidade" },
+  "three_body_title": { "message": "Problema dos Três Corpos" },
+  "three_body_preset_figure8": { "message": "Órbita em forma de 8" },
+  "three_body_preset_butterfly": { "message": "Borboleta" },
+  "three_body_preset_moth": { "message": "Mariposa" },
+  "three_body_preset_yinyang": { "message": "Yin-Yang" },
+  "three_body_preset_dragonfly": { "message": "Libélula" },
+  "three_body_preset_lagrange": { "message": "Triângulo de Lagrange" },
+  "three_body_preset_pythagorean": { "message": "Três Corpos Pitagórico" },
+  "three_body_preset_chaos": { "message": "Valores Iniciais Aleatórios" },
+
   "voronoi_eyebrow": { "message": "Particionamento espacial" },
   "voronoi_title": { "message": "Diagrama de Voronoi" },
   "voronoi_preset_mosaic": { "message": "Mosaico clássico" },
   "voronoi_preset_cellular": { "message": "Estrutura celular" },
   "voronoi_preset_nodes": { "message": "Nós de rede" },
-  "voronoi_preset_shards": { "message": "Fragmentos prismáticos" }
+  "voronoi_preset_shards": { "message": "Fragmentos prismáticos" },
+
+  "wave_eyebrow": { "message": "Interferência de Ondas · Sobreposição de Fontes de Onda" },
+  "wave_title": { "message": "Interferência de Ondas" },
+  "wave_preset_pair": { "message": "Fonte Dupla Clássica" },
+  "wave_preset_widepair": { "message": "Fonte Dupla com Espaçamento Amplo" },
+  "wave_preset_trio": { "message": "Fonte Tripla" },
+  "wave_preset_quad": { "message": "Fonte Quádrupla" },
+  "wave_preset_ember": { "message": "Fonte Dupla Ember" },
+  "wave_preset_diverging": { "message": "Fonte Dupla com Contraste Vermelho-Azul" },
+  "wave_preset_slowtrio": { "message": "Fonte Tripla Lenta" }
 }

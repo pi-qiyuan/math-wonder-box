@@ -303,22 +303,22 @@
     arrow(pNew.x2, pNew.y2, vel.vx2, vel.vy2);
   }
 
-  function drawInsetFrame(ctx, x, y, w, h, isDark, title) {
+  function drawInsetFrame(ctx, x, y, w, h, isDark, title, scale) {
     ctx.fillStyle = isDark ? "rgba(20, 20, 20, 0.55)" : "rgba(255, 255, 255, 0.7)";
     ctx.fillRect(x, y, w, h);
     ctx.strokeStyle = isDark ? "rgba(255,255,255,0.15)" : "rgba(0,0,0,0.15)";
-    ctx.lineWidth = 1;
+    ctx.lineWidth = scale;
     ctx.strokeRect(x, y, w, h);
     ctx.fillStyle = isDark ? "rgba(255,255,255,0.55)" : "rgba(0,0,0,0.55)";
-    ctx.font = "10px sans-serif";
-    ctx.fillText(title, x + 6, y + 12);
+    ctx.font = `${Math.round(10 * scale)}px sans-serif`;
+    ctx.fillText(title, x + 6 * scale, y + 12 * scale);
   }
 
-  function drawPhasePortrait(ctx, x, y, w, h, isDark) {
-    drawInsetFrame(ctx, x, y, w, h, isDark, chrome.i18n.getMessage("double_pendulum_phase"));
+  function drawPhasePortrait(ctx, x, y, w, h, isDark, scale) {
+    drawInsetFrame(ctx, x, y, w, h, isDark, global.chrome.i18n.getMessage("double_pendulum_phase"), scale);
     if (phaseCount < 2) return;
 
-    const plotX = x + 6, plotY = y + 18, plotW = w - 12, plotH = h - 24;
+    const plotX = x + 6 * scale, plotY = y + 18 * scale, plotW = w - 12 * scale, plotH = h - 24 * scale;
     // Fixed axis ranges keep the inset stable frame to frame.
     const thRange = Math.PI;      // theta1 roughly in [-PI, PI]
     const wRange = 14;            // omega1 typical range for this system
@@ -335,25 +335,45 @@
     ctx.rect(plotX, plotY, plotW, plotH);
     ctx.clip();
 
-    ctx.strokeStyle = isDark ? "rgba(100, 200, 255, 0.8)" : "rgba(20, 90, 160, 0.8)";
-    ctx.lineWidth = 1;
+    // Fade older segments in bands (oldest faint, newest full opacity) so the
+    // inset stays informative even once the trajectory has swept through
+    // most of the visible phase space. A chaotic trajectory genuinely does
+    // fill this region densely over time (that's expected, correct behavior
+    // for chaos — nothing wrong with the physics), but drawing the entire
+    // history at one constant opacity means overlapping strokes saturate
+    // into an undifferentiated blob after enough time, hiding the
+    // still-changing recent motion. Banding by recency (instead of stroking
+    // per-point, which would be thousands of draw calls/frame) keeps this
+    // cheap: a handful of stroke() calls per frame.
+    const BANDS = 6;
+    const bandSize = Math.ceil(phaseCount / BANDS);
     const tail = phaseTail();
-    ctx.beginPath();
-    for (let i = 0; i < phaseCount; i++) {
-      const idx = (tail + i) % PHASE_HISTORY;
-      const base = idx * 2;
-      const [px, py] = toPx(phaseBuf[base], phaseBuf[base + 1]);
-      if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+    for (let band = 0; band < BANDS; band++) {
+      const startI = band * bandSize;
+      if (startI >= phaseCount) break;
+      const endI = Math.min(phaseCount, startI + bandSize + 1); // +1 overlap for continuity
+      const bandAlpha = 0.12 + (band / (BANDS - 1)) * 0.68; // oldest ~0.12, newest ~0.8
+      ctx.strokeStyle = isDark
+        ? `rgba(100, 200, 255, ${bandAlpha})`
+        : `rgba(20, 90, 160, ${bandAlpha})`;
+      ctx.lineWidth = scale;
+      ctx.beginPath();
+      for (let i = startI; i < endI; i++) {
+        const idx = (tail + i) % PHASE_HISTORY;
+        const base = idx * 2;
+        const [px, py] = toPx(phaseBuf[base], phaseBuf[base + 1]);
+        if (i === startI) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+      }
+      ctx.stroke();
     }
-    ctx.stroke();
     ctx.restore();
   }
 
-  function drawEnergyGraph(ctx, x, y, w, h, isDark) {
-    drawInsetFrame(ctx, x, y, w, h, isDark, chrome.i18n.getMessage("double_pendulum_energy"));
+  function drawEnergyGraph(ctx, x, y, w, h, isDark, scale) {
+    drawInsetFrame(ctx, x, y, w, h, isDark, global.chrome.i18n.getMessage("double_pendulum_energy"), scale);
     if (energyCount < 2 || baselineEnergy === null) return;
 
-    const plotX = x + 6, plotY = y + 18, plotW = w - 12, plotH = h - 24;
+    const plotX = x + 6 * scale, plotY = y + 18 * scale, plotW = w - 12 * scale, plotH = h - 24 * scale;
     const tail = energyTail();
 
     // Auto-scale the vertical range to whatever deviation is actually
@@ -373,13 +393,14 @@
     ctx.clip();
 
     ctx.strokeStyle = isDark ? "rgba(255,255,255,0.25)" : "rgba(0,0,0,0.2)";
+    ctx.lineWidth = scale;
     ctx.beginPath();
     ctx.moveTo(plotX, plotY + plotH / 2);
     ctx.lineTo(plotX + plotW, plotY + plotH / 2);
     ctx.stroke();
 
     ctx.strokeStyle = isDark ? "rgba(120, 255, 160, 0.9)" : "rgba(0, 140, 70, 0.9)";
-    ctx.lineWidth = 1.5;
+    ctx.lineWidth = 1.5 * scale;
     ctx.beginPath();
     for (let i = 0; i < energyCount; i++) {
       const idx = (tail + i) % ENERGY_HISTORY;
@@ -395,8 +416,8 @@
     // hide whether drift is negligible (good RK4 behavior) or growing
     // (a sign of a real bug or too-large a time step).
     ctx.fillStyle = isDark ? "rgba(255,255,255,0.5)" : "rgba(0,0,0,0.5)";
-    ctx.font = "9px sans-serif";
-    ctx.fillText(`±${maxDev.toFixed(3)} J`, x + 6, y + h - 4);
+    ctx.font = `${Math.round(9 * scale)}px sans-serif`;
+    ctx.fillText(`±${maxDev.toFixed(3)} J`, x + 6 * scale, y + h - 4 * scale);
   }
 
   function tick(canvas, view) {
@@ -471,9 +492,17 @@
         drawVelocityArrows(ctx, pNew, vel, centerX, centerY, size, isDark);
 
         // Insets drawn last so they sit on top of everything else.
-        const insetW = 130, insetH = 90, margin = 8;
-        drawPhasePortrait(ctx, margin, margin, insetW, insetH, isDark);
-        drawEnergyGraph(ctx, width - insetW - margin, margin, insetW, insetH, isDark);
+        // Sized in raw canvas pixels, but the canvas' backing buffer is
+        // itself devicePixelRatio-scaled (done upstream when the canvas is
+        // sized to the display) — so a fixed pixel size here corresponds to
+        // a *smaller* on-screen size on high-DPI displays (e.g. 4K, where
+        // devicePixelRatio is commonly 2 or more) than on a standard
+        // display. Scaling by devicePixelRatio keeps the insets' actual
+        // on-screen (CSS-pixel) size consistent everywhere.
+        const insetScale = global.devicePixelRatio || 1;
+        const insetW = 130 * insetScale, insetH = 90 * insetScale, margin = 8 * insetScale;
+        drawPhasePortrait(ctx, margin, margin, insetW, insetH, isDark, insetScale);
+        drawEnergyGraph(ctx, width - insetW - margin, margin, insetW, insetH, isDark, insetScale);
       }
 
       time += dt;
@@ -538,7 +567,7 @@
       randomize,
       reset,
       get currentNameKey() { return activePreset.nameKey; },
-      // formula: "Chaos in Gravity",
+      formula: "d/dt(∂L/∂θ̇) = ∂L/∂θ",
       // explanationUrl: "explanations/double_pendulum.html",
     },
   };

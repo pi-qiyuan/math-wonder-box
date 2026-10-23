@@ -1,11 +1,14 @@
 {
-  "extension_name": { "message": "수학 미스터리 박스" },
-  "extension_description": { "message": "수학 미스터리 박스—새 탭을 열 때마다 색다른 것을 만나보세요. 이해하기 쉬운 설명과 함께 수십 가지 프랙탈 및 카오스 패턴의 역동적인 아름다움을 경험하며, 새 탭 페이지를 영감과 호기심의 출발점으로 바꿔보세요." },
+  "extension_name": { "message": "과학 미스터리 박스" },
+  "extension_description": { "message": "수학적 프랙탈, 카오스 시스템, 물리 현상의 역동적인 아름다움을 탐험하고, 이해하기 쉬운 과학 설명도 만나 보세요." },
   "popup_mode_title": { "message": "새 탭 모드" },
   "popup_status_checking": { "message": "현재 모드 확인 중..." },
   "popup_status_chrome_active": { "message": "현재 Chrome 기본 새 탭 페이지를 사용 중입니다." },
-  "popup_status_math_active": { "message": "현재 '수학 미스터리 박스' 새 탭 페이지를 사용 중입니다." },
+  "popup_status_math_active": { "message": "현재 '과학 미스터리 박스' 새 탭 페이지를 사용 중입니다." },
   "popup_button_restore": { "message": "내 새 탭 페이지로 전환" },
+  "popup_categories_title": { "message": "랜덤박스 카테고리" },
+  "category_math": { "message": "수학 미스터리 박스" },
+  "category_physics": { "message": "물리 미스터리 박스" },
   "newtab_title": { "message": "새 탭" },
   "newtab_button_chrome": { "message": "Chrome 기본 새 탭 페이지로 복원" },
   "newtab_search_placeholder": { "message": "검색 또는 주소 입력" },
@@ -25,10 +28,10 @@
   "fractal_info": { "message": "더 알아보기" },
   "dialog_switch_title": { "message": "새 탭 페이지 전환" },
   "dialog_switch_question": { "message": "Chrome의 기본 새 탭 페이지를 사용하시겠습니까?" },
-  "dialog_switch_copy": { "message": "전환 후에도 확장 프로그램 팝업을 통해 Math Mystery Box로 돌아갈 수 있습니다." },
+  "dialog_switch_copy": { "message": "전환 후에도 확장 프로그램 팝업을 통해 과학 미스터리 박스로 돌아갈 수 있습니다." },
   "dialog_cancel": { "message": "취소" },
   "dialog_confirm": { "message": "Chrome 새 탭 사용" },
-  "error_blocked_chrome_newtab": { "message": "이 확장 프로그램 페이지에서 Chrome의 기본 새 탭 페이지를 여는 것이 차단되었습니다. 확장 프로그램 팝업을 통해 Math Mystery Box로 돌아갈 수 있습니다." },
+  "error_blocked_chrome_newtab": { "message": "이 확장 프로그램 페이지에서 Chrome의 기본 새 탭 페이지를 여는 것이 차단되었습니다. 확장 프로그램 팝업을 통해 과학 미스터리 박스로 돌아갈 수 있습니다." },
   "theme_toggle_to_dark": { "message": "다크 모드로 전환" },
   "theme_toggle_to_light": { "message": "라이트 모드로 전환" },
   "fractal_save": { "message": "저장" },
@@ -37,7 +40,6 @@
   "footer_contact_us": { "message": "문의하기" },
   "footer_privacy_policy": { "message": "개인정보 처리방침" },
 
-  "aizawa_canvas_aria": { "message": "아이자와 어트랙터" },
   "aizawa_eyebrow": { "message": "구형 특이점 어트랙터" },
   "aizawa_title": { "message": "아이자와 어트랙터" },
   "aizawa_preset_classic": { "message": "클래식 아이자와" },
@@ -45,7 +47,6 @@
   "aizawa_preset_heart": { "message": "혼돈의 하트" },
   "aizawa_preset_top": { "message": "탑다운 궤도" },
 
-  "apollonian_canvas_aria": { "message": "아폴로니안 개스킷" },
   "apollonian_eyebrow": { "message": "데카르트의 원 정리" },
   "apollonian_title": { "message": "아폴로니안 개스킷" },
   "apollonian_preset_symmetric": { "message": "높은 대칭성" },
@@ -61,7 +62,6 @@
   "apollonian_preset_tight": { "message": "조밀한 채움" },
   "apollonian_preset_fine": { "message": "섬세한 질감" },
 
-  "barnsley_canvas_aria": { "message": "반슬리 고사리" },
   "barnsley_eyebrow": { "message": "반복 함수 시스템" },
   "barnsley_title": { "message": "반슬리 고사리" },
   "barnsley_preset_classic": { "message": "클래식" },
@@ -73,7 +73,6 @@
   "barnsley_preset_spiral": { "message": "나선형" },
   "barnsley_preset_maple": { "message": "단풍잎" },
 
-  "bifurcation_canvas_aria": { "message": "분기 다이어그램" },
   "bifurcation_eyebrow": { "message": "카오스 이론과 로지스틱 맵" },
   "bifurcation_title": { "message": "분기 다이어그램" },
   "bifurcation_preset_classic_chaos": { "message": "고전적 카오스 경로" },
@@ -88,7 +87,16 @@
   "bifurcation_preset_cubic_split": { "message": "3차 분기" },
   "bifurcation_preset_henon_shadow": { "message": "3차 분할" },
 
-  "chladni_canvas_aria": { "message": "클라드니 도형" },
+  "bouncing_ball_eyebrow": { "message": "강체 역학과 충돌" },
+  "bouncing_ball_title": { "message": "탄성 공" },
+  "bouncing_ball_drop": { "message": "✦ 상단을 클릭하여 공 투하 · 드래그하여 던지기 ✦" },
+  "bouncing_ball_preset_classic": { "message": "표준 중력" },
+  "bouncing_ball_preset_moon": { "message": "달 중력" },
+  "bouncing_ball_preset_mars": { "message": "화성 중력" },
+  "bouncing_ball_preset_bouncy": { "message": "슈퍼 탄성" },
+  "bouncing_ball_preset_zerog": { "message": "무중력" },
+  "bouncing_ball_preset_heavy": { "message": "무거운 납구" },
+
   "chladni_eyebrow": { "message": "음향 공명 패턴" },
   "chladni_title": { "message": "클라드니 도형" },
   "chladni_preset_classic": { "message": "전형적인 정사각형 판" },
@@ -97,7 +105,6 @@
   "chladni_preset_star": { "message": "별 모양 진동" },
   "chladni_preset_deep_sea": { "message": "심해의 질감" },
 
-  "clifford_canvas_aria": { "message": "클리포드 어트랙터" },
   "clifford_eyebrow": { "message": "동적 클리포드 어트랙터" },
   "clifford_title": { "message": "클리포드 어트랙터" },
   "clifford_preset_feather": { "message": "클래식 깃털" },
@@ -119,7 +126,16 @@
   "clifford_preset_branch": { "message": "가지치는 경로" },
   "clifford_preset_cross": { "message": "대칭형 십자" },
 
-  "de_jong_canvas_aria": { "message": "데종 어트랙터" },
+  "cradle_eyebrow": { "message": "뉴턴의 요람 · 운동량 전달" },
+  "cradle_title": { "message": "뉴턴의 요람" },
+  "cradle_preset_classic1": { "message": "기본형 (1개 당기기)" },
+  "cradle_preset_classic2": { "message": "기본형 (2개 당기기)" },
+  "cradle_preset_seven1": { "message": "7구 (1개 당기기)" },
+  "cradle_preset_seven3": { "message": "7구 (3개 당기기)" },
+  "cradle_preset_bothsides": { "message": "양쪽에서 당기기" },
+  "cradle_preset_lossy": { "message": "감쇠 진자" },
+  "cradle_preset_nine1": { "message": "9구 (1개 당기기)" },
+
   "de_jong_eyebrow": { "message": "동적 데종 어트랙터" },
   "de_jong_title": { "message": "데종 어트랙터" },
   "de_jong_preset_nebula": { "message": "성운 소용돌이" },
@@ -135,7 +151,16 @@
   "de_jong_preset_stardust": { "message": "스타더스트 궤도" },
   "de_jong_preset_feather": { "message": "엮인 깃털" },
 
-  "double_pendulum_canvas_aria": { "message": "이중 진자 궤적" },
+  "dla_eyebrow": { "message": "DLA 성장 · 확산 제한 응집" },
+  "dla_title": { "message": "DLA 결정 성장" },
+  "dla_preset_snowflake": { "message": "눈송이" },
+  "dla_preset_coral": { "message": "산호" },
+  "dla_preset_lightning": { "message": "번개 패턴" },
+  "dla_preset_moss": { "message": "이끼 군집" },
+  "dla_preset_windowfrost": { "message": "창문 성에" },
+  "dla_preset_reef": { "message": "산호초" },
+  "dla_preset_ink": { "message": "잉크 눈송이" },
+
   "double_pendulum_eyebrow": { "message": "카오스와 해밀턴 역학" },
   "double_pendulum_title": { "message": "이중 진자 궤적" },
   "double_pendulum_energy": { "message": "총 에너지 (오차 감지)" },
@@ -145,7 +170,6 @@
   "double_pendulum_preset_extended": { "message": "긴 팔" },
   "double_pendulum_preset_chaos_high": { "message": "고에너지 상태" },
 
-  "dragon_canvas_aria": { "message": "드래곤 프랙탈" },
   "dragon_eyebrow": { "message": "자기 유사 프랙탈 접기" },
   "dragon_title": { "message": "드래곤 프랙탈" },
   "dragon_preset_classic_emerald": { "message": "에메랄드 드래곤" },
@@ -155,7 +179,6 @@
   "dragon_preset_violet_phantom": { "message": "보랏빛 환영" },
   "dragon_preset_fire_serpent": { "message": "불의 뱀" },
 
-  "epicycloid_canvas_aria": { "message": "에피사이클로이드/만화경" },
   "epicycloid_eyebrow": { "message": "스피로그래프 & 에피사이클로이드" },
   "epicycloid_title": { "message": "에피사이클로이드" },
   "epicycloid_preset_cardioid": { "message": "클래식 카디오이드" },
@@ -167,7 +190,6 @@
   "epicycloid_preset_dahlia": { "message": "달리아 스탬프" },
   "epicycloid_preset_galaxy": { "message": "나선 은하" },
 
-  "fibonacci_canvas_aria": { "message": "피보나치 황금 나선" },
   "fibonacci_eyebrow": { "message": "자연의 비율" },
   "fibonacci_title": { "message": "피보나치 나선형 조개" },
   "fibonacci_preset_shell": { "message": "심해 앵무조개" },
@@ -175,7 +197,6 @@
   "fibonacci_preset_rainbow": { "message": "무지개색 정사각형" },
   "fibonacci_preset_depth": { "message": "단색의 깊이감" },
 
-  "fibonacci_tree_canvas_aria": { "message": "피보나치 나무" },
   "fibonacci_tree_eyebrow": { "message": "재귀적 성장" },
   "fibonacci_tree_title": { "message": "피보나치 나무" },
   "fibonacci_tree_preset_golden": { "message": "황금비 나무" },
@@ -191,7 +212,25 @@
   "fibonacci_tree_preset_emerald": { "message": "에메랄드 숲" },
   "fibonacci_tree_preset_frost": { "message": "서리 결정 꽃" },
 
-  "gumowski_mira_canvas_aria": { "message": "Gumowski-Mira 끌개" },
+  "fourier_shape_eyebrow": { "message": "푸리에 드로잉 · 회전하는 원들의 중첩" },
+  "fourier_shape_title": { "message": "푸리에 드로잉" },
+  "fourier_shape": { "message": "모양" },
+  "fourier_shape_star": { "message": "별" },
+  "fourier_shape_heart": { "message": "하트" },
+  "fourier_shape_infinity": { "message": "렘니스케이트 (∞)" },
+  "fourier_shape_rose5": { "message": "5잎 장미" },
+  "fourier_shape_rose4": { "message": "4잎 장미" },
+
+  "galton_eyebrow": { "message": "골턴 보드 · 이항 분포" },
+  "galton_title": { "message": "골턴 보드" },
+  "galton_preset_classic": { "message": "기본형" },
+  "galton_preset_dense": { "message": "촘촘한 핀" },
+  "galton_preset_coarse": { "message": "성긴 핀" },
+  "galton_preset_skew_left": { "message": "왼쪽으로 치우침" },
+  "galton_preset_skew_right": { "message": "오른쪽으로 치우침" },
+  "galton_preset_confetti": { "message": "색종이 조각" },
+  "galton_preset_slow": { "message": "슬로우 모션" },
+
   "gumowski_mira_eyebrow": { "message": "동적 Gumowski-Mira 끌개" },
   "gumowski_mira_title": { "message": "Gumowski-Mira 끌개" },
   "gumowski_mira_preset_star": { "message": "오각별" },
@@ -207,7 +246,16 @@
   "gumowski_mira_preset_orbit": { "message": "궤도 공명" },
   "gumowski_mira_preset_solar": { "message": "태양 플레어" },
 
-  "hilbert_canvas_aria": { "message": "힐베르트 곡선" },
+  "harmono_eyebrow": { "message": "Harmono · 감쇠 단순 조화 운동" },
+  "harmono_title": { "message": "Harmono" },
+  "harmono_preset_rose32": { "message": "3잎 장미 (3:2)" },
+  "harmono_preset_rose53": { "message": "5잎 장미 (5:3)" },
+  "harmono_preset_rose75": { "message": "7잎 장미 (7:5)" },
+  "harmono_preset_rose85": { "message": "조밀한 장미 (8:5)" },
+  "harmono_preset_lace": { "message": "레이스 패턴" },
+  "harmono_preset_gold": { "message": "황금 장미" },
+  "harmono_preset_wild": { "message": "거칠고 조밀한 패턴" },
+
   "hilbert_eyebrow": { "message": "재귀적 공간 채움 곡선" },
   "hilbert_title": { "message": "힐베르트 곡선" },
   "hilbert_preset_classic_circuit": { "message": "에메랄드 회로" },
@@ -217,7 +265,6 @@
   "hilbert_preset_violet_web": { "message": "바이올렛 웹" },
   "hilbert_preset_fire_flow": { "message": "불의 흐름" },
 
-  "hopalong_canvas_aria": { "message": "Hopalong 어트랙터" },
   "hopalong_eyebrow": { "message": "Barry Martin의 Hopalong" },
   "hopalong_title": { "message": "Hopalong 어트랙터" },
   "hopalong_preset_standard": { "message": "클래식 Hopalong" },
@@ -229,7 +276,6 @@
   "hopalong_preset_vortex": { "message": "공간 소용돌이" },
   "hopalong_preset_crystal": { "message": "결정 구조" },
 
-  "ikeda_canvas_aria": { "message": "이케다 어트랙터" },
   "ikeda_eyebrow": { "message": "동적 이케다 어트랙터" },
   "ikeda_title": { "message": "이케다 어트랙터" },
   "ikeda_preset_whirlpool": { "message": "심해의 소용돌이" },
@@ -245,7 +291,6 @@
   "ikeda_preset_typhoon": { "message": "태풍의 눈" },
   "ikeda_preset_gyre": { "message": "순환하는 소용돌이" },
 
-  "julia_canvas_aria": { "message": "줄리아 컬렉션" },
   "julia_eyebrow": { "message": "만델브로의 내부 모습" },
   "julia_title": { "message": "줄리아 컬렉션" },
   "julia_preset_golden": { "message": "골든 섹션" },
@@ -257,7 +302,6 @@
   "julia_preset_cauliflower": { "message": "프랙탈 콜리플라워" },
   "julia_preset_clouds": { "message": "환각적으로 소용돌이치는 구름" },
 
-  "koch_canvas_aria": { "message": "코흐 눈송이" },
   "koch_eyebrow": { "message": "재귀적 기하학" },
   "koch_title": { "message": "코흐 눈송이" },
   "koch_preset_icy": { "message": "얼음 결정" },
@@ -265,7 +309,6 @@
   "koch_preset_golden": { "message": "황금 비늘" },
   "koch_preset_rainbow": { "message": "무지개 프랙탈" },
 
-  "langtons_ant_canvas_aria": { "message": "랭턴의 개미" },
   "langtons_ant_eyebrow": { "message": "셀룰러 오토마톤" },
   "langtons_ant_title": { "message": "랭턴의 개미" },
   "langtons_ant_preset_classic": { "message": "기본 이진 방식" },
@@ -274,7 +317,6 @@
   "langtons_ant_preset_diamond": { "message": "확장하는 다이아몬드" },
   "langtons_ant_preset_multi": { "message": "다색 경로" },
 
-  "levy_canvas_aria": { "message": "레비 C 곡선" },
   "levy_eyebrow": { "message": "재귀적으로 접히는 프랙탈" },
   "levy_title": { "message": "레비 C 곡선" },
   "levy_preset_icy": { "message": "얼음 깃털 궤적" },
@@ -287,7 +329,15 @@
   "levy_preset_twisted_dragon": { "message": "뒤틀린 용" },
   "levy_preset_kaleidoscope_bloom": { "message": "만화경 꽃" },
 
-  "lissajous_canvas_aria": { "message": "리사주 곡선" },
+  "licht_eyebrow": { "message": "리히텐베르그 그림 · 유전체 파괴" },
+  "licht_title": { "message": "리히텐베르크 그림" },
+  "licht_preset_starburst_fine": { "message": "좋은 별빛" },
+  "licht_preset_starburst_thick": { "message": "두꺼운 별빛" },
+  "licht_preset_strike_fine": { "message": "미세 타격" },
+  "licht_preset_strike_thick": { "message": "두꺼운 타격" },
+  "licht_preset_mossy": { "message": "이끼 방전" },
+  "licht_preset_ink": { "message": "잉크 스타버스트" },
+
   "lissajous_eyebrow": { "message": "고조파 진동" },
   "lissajous_title": { "message": "리사주 곡선" },
   "lissajous_preset_classic": { "message": "고조파 균형" },
@@ -298,7 +348,6 @@
   "lissajous_preset_lattice": { "message": "고조파 격자" },
   "lissajous_preset_weave": { "message": "스타버스트 위브" },
 
-  "lorenz_canvas_aria": { "message": "로렌츠 끌개" },
   "lorenz_eyebrow": { "message": "나비 효과" },
   "lorenz_title": { "message": "로렌츠 끌개" },
   "lorenz_preset_classic": { "message": "클래식 나비" },
@@ -308,11 +357,19 @@
   "lorenz_preset_storm": { "message": "고에너지 폭풍" },
   "lorenz_preset_galaxy": { "message": "쌍성계" },
 
-  "mandelbrot_canvas_aria": { "message": "망델브로 집합" },
+  "magnet_eyebrow": { "message": "자석 진자 프랙탈: 혼돈과 끌개 영역" },
+  "magnet_title": { "message": "자석 진자 프랙탈" },
+  "magnet_preset_triangle": { "message": "자석 3개" },
+  "magnet_preset_square": { "message": "자석 4개" },
+  "magnet_preset_pentagon": { "message": "자석 5개" },
+  "magnet_preset_hexagon": { "message": "자석 6개" },
+  "magnet_preset_calm": { "message": "차분함 (강한 감쇠)" },
+  "magnet_preset_wild": { "message": "격렬함 (약한 감쇠)" },
+  "magnet_preset_mono": { "message": "단색 자석 3개" },
+
   "mandelbrot_eyebrow": { "message": "간단한 망델브로 집합" },
   "mandelbrot_title": { "message": "망델브로" },
 
-  "newton_canvas_aria": { "message": "뉴턴 프랙탈" },
   "newton_eyebrow": { "message": "근 찾기 반복" },
   "newton_title": { "message": "뉴턴 프랙탈" },
   "newton_preset_classic": { "message": "고전적 근" },
@@ -324,9 +381,8 @@
   "newton_preset_transcendental": { "message": "사인파" },
   "newton_preset_inverted": { "message": "반전된 깊이" },
 
-  "noise_title": { "message": "노이즈 흐름장" },
   "noise_eyebrow": { "message": "제너레이티브 아트" },
-  "noise_canvas_aria": { "message": "노이즈 흐름장" },
+  "noise_title": { "message": "노이즈 흐름장" },
   "noise_preset_nebula": { "message": "성운" },
   "noise_preset_wind": { "message": "강풍" },
   "noise_preset_vortex": { "message": "심해의 소용돌이" },
@@ -336,7 +392,16 @@
   "noise_preset_turbulence": { "message": "혼란스러운 난류" },
   "noise_preset_aurora": { "message": "오로라" },
 
-  "penrose_canvas_aria": { "message": "펜로즈 타일링" },
+  "pendulum_wave_eyebrow": { "message": "진자 파동 · 단진자" },
+  "pendulum_wave_title": { "message": "진자 파동" },
+  "pendulum_wave_preset_classic": { "message": "고전적 진자 파동" },
+  "pendulum_wave_preset_ribbon": { "message": "리본" },
+  "pendulum_wave_preset_hanging": { "message": "매달린 진자" },
+  "pendulum_wave_preset_sparse": { "message": "성긴 배열" },
+  "pendulum_wave_preset_slow": { "message": "느린 파동" },
+  "pendulum_wave_preset_aurora": { "message": "오로라 진자" },
+  "pendulum_wave_preset_dense": { "message": "조밀한 짜임" },
+
   "penrose_eyebrow": { "message": "비주기적 타일링" },
   "penrose_title": { "message": "펜로즈 타일링" },
   "penrose_preset_classic": { "message": "클래식 골드 & 블루" },
@@ -351,7 +416,6 @@
   "penrose_preset_breathing": { "message": "숨 쉬는 빛" },
   "penrose_preset_kaleidoscope": { "message": "만화경" },
 
-  "phyllotaxis_canvas_aria": { "message": "피보나치 식물축" },
   "phyllotaxis_eyebrow": { "message": "수학적 식물학" },
   "phyllotaxis_title": { "message": "피보나치 phyllotaxis" },
   "phyllotaxis_preset_seed": { "message": "천천히 자라는 해바라기" },
@@ -364,7 +428,6 @@
   "phyllotaxis_preset_ripple": { "message": "phyllotaxis_ripple" },
   "phyllotaxis_preset_cloud": { "message": "양자 구름" },
 
-  "pythagoras_canvas_aria": { "message": "피타고라스 나무" },
   "pythagoras_eyebrow": { "message": "재귀적 기하학" },
   "pythagoras_title": { "message": "피타고라스 나무" },
   "pythagoras_preset_classic": { "message": "대칭의 숲" },
@@ -375,7 +438,6 @@
   "pythagoras_preset_ocean": { "message": "깊은 바다의 푸름" },
   "pythagoras_preset_fire": { "message": "타오르는 불길" },
 
-  "rd_canvas_aria": { "message": "반응-확산 시스템" },
   "rd_eyebrow": { "message": "패턴 형성" },
   "rd_title": { "message": "반응-확산 시스템" },
   "rd_preset_coral": { "message": "성장: 산호" },
@@ -384,7 +446,6 @@
   "rd_preset_spots": { "message": "형태: 반점" },
   "rd_preset_unstable": { "message": "혼돈: 불안정" },
 
-  "rose_canvas_aria": { "message": "장미 곡선 / 마우러 장미" },
   "rose_eyebrow": { "message": "극좌표 사인 & 마우러 장미" },
   "rose_title": { "message": "장미 곡선" },
   "rose_preset_trifolium": { "message": "전형적인 세 잎 장미" },
@@ -396,7 +457,6 @@
   "rose_preset_interlaced_bloom": { "message": "얽힌 꽃" },
   "rose_preset_lace_flower": { "message": "레이스 꽃" },
 
-  "sierpinski_canvas_aria": { "message": "시어핀스키 카펫" },
   "sierpinski_eyebrow": { "message": "재귀적 정사각형 분할" },
   "sierpinski_title": { "message": "시어핀스키 카펫" },
   "sierpinski_preset_classic_gold": { "message": "골든 매트릭스" },
@@ -406,7 +466,6 @@
   "sierpinski_preset_fire_matrix": { "message": "파이어 매트릭스" },
   "sierpinski_preset_violet_lattice": { "message": "바이올렛 격자" },
 
-  "sierpinski_tri_canvas_aria": { "message": "시어핀스키 삼각형" },
   "sierpinski_tri_eyebrow": { "message": "재귀적 삼각형 분할" },
   "sierpinski_tri_title": { "message": "시어핀스키 삼각형" },
   "sierpinski_tri_preset_golden": { "message": "황금 피라미드" },
@@ -416,7 +475,6 @@
   "sierpinski_tri_preset_fire": { "message": "타오르는 정상" },
   "sierpinski_tri_preset_violet": { "message": "보랏빛 프리즘" },
 
-  "spirograph_canvas_aria": { "message": "스피로그래프(하이포트로코이드)" },
   "spirograph_eyebrow": { "message": "기하학적 스피로그래프" },
   "spirograph_title": { "message": "스피로그래프" },
   "spirograph_preset_classic_star": { "message": "클래식 별" },
@@ -428,11 +486,31 @@
   "spirograph_preset_fire_blossom": { "message": "불꽃 꽃잎" },
   "spirograph_preset_violet_vortex": { "message": "보랏빛 소용돌이" },
 
-  "voronoi_canvas_aria": { "message": "보로노이 다이어그램" },
+  "three_body_eyebrow": { "message": "삼체 문제 · 중력" },
+  "three_body_title": { "message": "삼체 문제" },
+  "three_body_preset_figure8": { "message": "8자 궤도" },
+  "three_body_preset_butterfly": { "message": "나비" },
+  "three_body_preset_moth": { "message": "나방" },
+  "three_body_preset_yinyang": { "message": "음양" },
+  "three_body_preset_dragonfly": { "message": "잠자리" },
+  "three_body_preset_lagrange": { "message": "라그랑주 삼각형" },
+  "three_body_preset_pythagorean": { "message": "피타고라스 삼체" },
+  "three_body_preset_chaos": { "message": "무작위 초기값" },
+
   "voronoi_eyebrow": { "message": "공간 분할" },
   "voronoi_title": { "message": "보로노이 다이어그램" },
   "voronoi_preset_mosaic": { "message": "클래식 모자이크" },
   "voronoi_preset_cellular": { "message": "세포 구조" },
   "voronoi_preset_nodes": { "message": "네트워크 노드" },
-  "voronoi_preset_shards": { "message": "프리즘 조각" }
+  "voronoi_preset_shards": { "message": "프리즘 조각" },
+
+  "wave_eyebrow": { "message": "파동 간섭 · 파원 중첩" },
+  "wave_title": { "message": "파동 간섭" },
+  "wave_preset_pair": { "message": "기본 이중 파원" },
+  "wave_preset_widepair": { "message": "넓은 간격의 이중 파원" },
+  "wave_preset_trio": { "message": "삼중 파원" },
+  "wave_preset_quad": { "message": "사중 파원" },
+  "wave_preset_ember": { "message": "엠버(Ember) 이중 파원" },
+  "wave_preset_diverging": { "message": "적청 대비 이중 파원" },
+  "wave_preset_slowtrio": { "message": "느린 삼중 파원" }
 }

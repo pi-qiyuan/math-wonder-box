@@ -340,12 +340,7 @@
       cleanup,
       randomize,
       reset,
-      /*
-      get formula() { 
-        return PRESETS[currentPresetIndex].formula;
-      },
-      */
-      // explanationUrl: "explanations/levy_curve.html",
+      explanationUrl: "/tools/math-wonder-box/levy-curve.html",
     },
   };
 })(window);

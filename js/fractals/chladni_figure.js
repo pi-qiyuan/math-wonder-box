@@ -196,7 +196,7 @@
       randomize,
       reset,
       // get formula() { return PRESETS[currentPresetIndex].formula; },
-      // explanationUrl: "explanations/chladni_figure.html",
+      explanationUrl: "/tools/math-wonder-box/chladni-figure.html",
     },
   };
 })(window);

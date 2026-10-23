@@ -274,7 +274,7 @@
       get currentNameKey() { return PRESETS[currentPresetIndex].nameKey; },
       draw, cleanup, randomize,
       formula: "d(P, Sᵢ) = minⱼ d(P, Sⱼ)",
-      // explanationUrl: "explanations/voronoi.html",
+      explanationUrl: "/tools/math-wonder-box/voronoi.html",
     },
   };
 })(window);

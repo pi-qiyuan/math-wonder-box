@@ -175,7 +175,7 @@
       get formula() { 
         return PRESETS[currentPresetIndex].formula;
       },
-      // explanationUrl: "explanations/sierpinski_carpet.html",
+      explanationUrl: "/tools/math-wonder-box/sierpinski-carpet.html",
     },
   };
 })(window);

@@ -1,11 +1,14 @@
 {
-  "extension_name": { "message": "Math Wonder Box" },
-  "extension_description": { "message": "Математическая «коробка с сюрпризом»: каждый раз, открывая её, вы видите что-то новое. Насладитесь динамичной красотой десятков фрактальных и хаотических узоров, дополненных понятными пояснениями, и превратите страницу новой вкладки в источник вдохновения и новых открытий." },
+  "extension_name": { "message": "Коробка научных чудес" },
+  "extension_description": { "message": "Откройте для себя динамическую красоту математических фракталов, хаотических систем и физических явлений с помощью простых и понятных научных объяснений." },
   "popup_mode_title": { "message": "Режим новой вкладки" },
   "popup_status_checking": { "message": "Проверка текущего режима..." },
   "popup_status_chrome_active": { "message": "Сейчас используется стандартная страница новой вкладки Chrome." },
-  "popup_status_math_active": { "message": "Сейчас используется страница новой вкладки Math Mystery Box." },
+  "popup_status_math_active": { "message": "Сейчас используется страница новой вкладки Коробка научных чудес." },
   "popup_button_restore": { "message": "Переключиться на мою страницу новой вкладки" },
+  "popup_categories_title": { "message": "Категории коробок с чудесами" },
+  "category_math": { "message": "Коробка математических чудес" },
+  "category_physics": { "message": "Коробка чудес физики" },
   "newtab_title": { "message": "Новая вкладка" },
   "newtab_button_chrome": { "message": "Вернуть стандартную страницу новой вкладки Chrome" },
   "newtab_search_placeholder": { "message": "Поиск или ввод адреса" },
@@ -25,10 +28,10 @@
   "fractal_info": { "message": "Подробнее" },
   "dialog_switch_title": { "message": "Смена страницы новой вкладки" },
   "dialog_switch_question": { "message": "Использовать встроенную страницу новой вкладки Chrome?" },
-  "dialog_switch_copy": { "message": "После переключения вы сможете вернуться к Math Mystery Box через всплывающее окно расширения." },
+  "dialog_switch_copy": { "message": "После переключения вы сможете вернуться к Коробка научных чудес через всплывающее окно расширения." },
   "dialog_cancel": { "message": "Отмена" },
   "dialog_confirm": { "message": "Использовать новую вкладку Chrome" },
-  "error_blocked_chrome_newtab": { "message": "Chrome заблокировал открытие встроенной страницы новой вкладки с этой страницы расширения. Вы по-прежнему можете вернуться к Math Mystery Box через всплывающее окно расширения." },
+  "error_blocked_chrome_newtab": { "message": "Chrome заблокировал открытие встроенной страницы новой вкладки с этой страницы расширения. Вы по-прежнему можете вернуться к Коробка научных чудес Box через всплывающее окно расширения." },
   "theme_toggle_to_dark": { "message": "Переключить на темную тему" },
   "theme_toggle_to_light": { "message": "Переключить на светлую тему" },
   "fractal_save": { "message": "Сохранить" },
@@ -37,7 +40,6 @@
   "footer_contact_us": { "message": "Связаться с нами" },
   "footer_privacy_policy": { "message": "Политика конфиденциальности" },
 
-  "aizawa_canvas_aria": { "message": "Аттрактор Аидзавы" },
   "aizawa_eyebrow": { "message": "Аттрактор со сферической сингулярностью" },
   "aizawa_title": { "message": "Аттрактор Аидзавы" },
   "aizawa_preset_classic": { "message": "Классический Аидзава" },
@@ -45,7 +47,6 @@
   "aizawa_preset_heart": { "message": "Хаотичное сердце" },
   "aizawa_preset_top": { "message": "Орбита (вид сверху)" },
 
-  "apollonian_canvas_aria": { "message": "Аполлониева сеть" },
   "apollonian_eyebrow": { "message": "Теорема Декарта о касающихся окружностях" },
   "apollonian_title": { "message": "Аполлониева сеть" },
   "apollonian_preset_symmetric": { "message": "Высокая симметрия" },
@@ -61,7 +62,6 @@
   "apollonian_preset_tight": { "message": "Плотная упаковка" },
   "apollonian_preset_fine": { "message": "Мелкая текстура" },
 
-  "barnsley_canvas_aria": { "message": "Папоротник Барнсли" },
   "barnsley_eyebrow": { "message": "Система итерируемых функций" },
   "barnsley_title": { "message": "Папоротник Барнсли" },
   "barnsley_preset_classic": { "message": "Классический" },
@@ -73,7 +73,6 @@
   "barnsley_preset_spiral": { "message": "Спиральный" },
   "barnsley_preset_maple": { "message": "Кленовый лист" },
 
-  "bifurcation_canvas_aria": { "message": "Диаграмма бифуркаций" },
   "bifurcation_eyebrow": { "message": "Теория хаоса и логистические отображения" },
   "bifurcation_title": { "message": "Диаграмма бифуркаций" },
   "bifurcation_preset_classic_chaos": { "message": "Классический путь к хаосу" },
@@ -88,7 +87,16 @@
   "bifurcation_preset_cubic_split": { "message": "Кубическая бифуркация" },
   "bifurcation_preset_henon_shadow": { "message": "Кубическое расщепление" },
 
-  "chladni_canvas_aria": { "message": "Фигуры Хладни" },
+  "bouncing_ball_eyebrow": { "message": "Механика твёрдого тела и столкновения" },
+  "bouncing_ball_title": { "message": "Упругие мячи" },
+  "bouncing_ball_drop": { "message": "✦ Нажмите сверху для броска мяча · Перетащите для запуска ✦" },
+  "bouncing_ball_preset_classic": { "message": "Классическая гравитация" },
+  "bouncing_ball_preset_moon": { "message": "Лунная гравитация" },
+  "bouncing_ball_preset_mars": { "message": "Марсианская гравитация" },
+  "bouncing_ball_preset_bouncy": { "message": "Суперупругость" },
+  "bouncing_ball_preset_zerog": { "message": "Невесомость" },
+  "bouncing_ball_preset_heavy": { "message": "Тяжёлый свинец" },
+
   "chladni_eyebrow": { "message": "Узоры акустического резонанса" },
   "chladni_title": { "message": "Фигуры Хладни" },
   "chladni_preset_classic": { "message": "Классическая квадратная пластина" },
@@ -97,7 +105,6 @@
   "chladni_preset_star": { "message": "Звездообразная вибрация" },
   "chladni_preset_deep_sea": { "message": "Глубоководная текстура" },
 
-  "clifford_canvas_aria": { "message": "Аттрактор Клиффорда" },
   "clifford_eyebrow": { "message": "Динамический аттрактор Клиффорда" },
   "clifford_title": { "message": "Аттрактор Клиффорда" },
   "clifford_preset_feather": { "message": "Классическое перо" },
@@ -119,7 +126,16 @@
   "clifford_preset_branch": { "message": "Ветвящийся путь" },
   "clifford_preset_cross": { "message": "Симметричный крест" },
 
-  "de_jong_canvas_aria": { "message": "Аттрактор Де Йонга" },
+  "cradle_eyebrow": { "message": "Pêndulo de Newton · Transferência de Momento" },
+  "cradle_title": { "message": "Pêndulo de Newton" },
+  "cradle_preset_classic1": { "message": "Clássico (Puxar 1)" },
+  "cradle_preset_classic2": { "message": "Clássico (Puxar 2)" },
+  "cradle_preset_seven1": { "message": "Sete bolas (Puxar 1)" },
+  "cradle_preset_seven3": { "message": "Sete bolas (Puxar 3)" },
+  "cradle_preset_bothsides": { "message": "Puxar de ambos os lados" },
+  "cradle_preset_lossy": { "message": "Pêndulo amortecido" },
+  "cradle_preset_nine1": { "message": "Nove bolas (Puxar 1)" },
+
   "de_jong_eyebrow": { "message": "Динамический аттрактор Де Йонга" },
   "de_jong_title": { "message": "Аттрактор Де Йонга" },
   "de_jong_preset_nebula": { "message": "Туманность Вихрь" },
@@ -135,7 +151,6 @@
   "de_jong_preset_stardust": { "message": "Орбита звездной пыли" },
   "de_jong_preset_feather": { "message": "Переплетенные перья" },
 
-  "double_pendulum_canvas_aria": { "message": "Траектории двойного маятника" },
   "double_pendulum_eyebrow": { "message": "Хаос и гамильтонова механика" },
   "double_pendulum_title": { "message": "Траектории двойного маятника" },
   "double_pendulum_energy": { "message": "Полная энергия (отслеживание дрейфа)" },
@@ -145,7 +160,16 @@
   "double_pendulum_preset_extended": { "message": "Удлиненные плечи" },
   "double_pendulum_preset_chaos_high": { "message": "Высокоэнергетическое состояние" },
 
-  "dragon_canvas_aria": { "message": "Фрактал «Дракон»" },
+  "dla_eyebrow": { "message": "Рост DLA · Диффузионно-ограниченная агрегация" },
+  "dla_title": { "message": "Рост кристаллов DLA" },
+  "dla_preset_snowflake": { "message": "Снежинка" },
+  "dla_preset_coral": { "message": "Коралл" },
+  "dla_preset_lightning": { "message": "Молния" },
+  "dla_preset_moss": { "message": "Скопление мха" },
+  "dla_preset_windowfrost": { "message": "Морозный узор" },
+  "dla_preset_reef": { "message": "Риф" },
+  "dla_preset_ink": { "message": "Чернильная снежинка" },
+
   "dragon_eyebrow": { "message": "Самоподобное фрактальное складывание" },
   "dragon_title": { "message": "Фрактал «Дракон»" },
   "dragon_preset_classic_emerald": { "message": "Изумрудный дракон" },
@@ -155,7 +179,6 @@
   "dragon_preset_violet_phantom": { "message": "Фиолетовый фантом" },
   "dragon_preset_fire_serpent": { "message": "Огненный змей" },
 
-  "epicycloid_canvas_aria": { "message": "Эпициклоида / Калейдоскоп" },
   "epicycloid_eyebrow": { "message": "Спирограф и эпициклоида" },
   "epicycloid_title": { "message": "Эпициклоида" },
   "epicycloid_preset_cardioid": { "message": "Классическая кардиоида" },
@@ -167,7 +190,6 @@
   "epicycloid_preset_dahlia": { "message": "Георгин" },
   "epicycloid_preset_galaxy": { "message": "Спиральная галактика" },
 
-  "fibonacci_canvas_aria": { "message": "Золотая спираль Фибоначчи" },
   "fibonacci_eyebrow": { "message": "Природные пропорции" },
   "fibonacci_title": { "message": "Раковина со спиралью Фибоначчи" },
   "fibonacci_preset_shell": { "message": "Глубоководный наутилус" },
@@ -175,7 +197,6 @@
   "fibonacci_preset_rainbow": { "message": "Радужные квадраты" },
   "fibonacci_preset_depth": { "message": "Монохромная глубина" },
 
-  "fibonacci_tree_canvas_aria": { "message": "Дерево Фибоначчи" },
   "fibonacci_tree_eyebrow": { "message": "Рекурсивный рост" },
   "fibonacci_tree_title": { "message": "Дерево Фибоначчи" },
   "fibonacci_tree_preset_golden": { "message": "Дерево золотого сечения" },
@@ -191,7 +212,25 @@
   "fibonacci_tree_preset_emerald": { "message": "Изумрудный лес" },
   "fibonacci_tree_preset_frost": { "message": "Ледяной кристаллический цветок" },
 
-  "gumowski_mira_canvas_aria": { "message": "Аттрактор Гумовского-Мира" },
+  "fourier_shape_eyebrow": { "message": "Рисование по Фурье · Суперпозиция вращающихся колес" },
+  "fourier_shape_title": { "message": "Рисование по Фурье" },
+  "fourier_shape": { "message": "Фигура" },
+  "fourier_shape_star": { "message": "Пятиконечная звезда" },
+  "fourier_shape_heart": { "message": "Сердце" },
+  "fourier_shape_infinity": { "message": "Лемниската (∞)" },
+  "fourier_shape_rose5": { "message": "Пятилепестковая роза" },
+  "fourier_shape_rose4": { "message": "Четырехлепестковая роза" },
+
+  "galton_eyebrow": { "message": "Доска Гальтона · Биномиальное распределение" },
+  "galton_title": { "message": "Доска Гальтона" },
+  "galton_preset_classic": { "message": "Классический" },
+  "galton_preset_dense": { "message": "Частые штифты" },
+  "galton_preset_coarse": { "message": "Редкие штифты" },
+  "galton_preset_skew_left": { "message": "Сдвиг влево" },
+  "galton_preset_skew_right": { "message": "Сдвиг вправо" },
+  "galton_preset_confetti": { "message": "Конфетти" },
+  "galton_preset_slow": { "message": "Замедленное движение" },
+
   "gumowski_mira_eyebrow": { "message": "Динамический аттрактор Гумовского-Мира" },
   "gumowski_mira_title": { "message": "Аттрактор Гумовского-Мира" },
   "gumowski_mira_preset_star": { "message": "Пятиконечная звезда" },
@@ -207,7 +246,16 @@
   "gumowski_mira_preset_orbit": { "message": "Орбитальный резонанс" },
   "gumowski_mira_preset_solar": { "message": "Солнечная вспышка" },
 
-  "hilbert_canvas_aria": { "message": "Кривая Гильберта" },
+  "harmono_eyebrow": { "message": "Harmono · Затухающие гармонические колебания" },
+  "harmono_title": { "message": "Harmono" },
+  "harmono_preset_rose32": { "message": "Роза с 3 лепестками (3:2)" },
+  "harmono_preset_rose53": { "message": "Роза с 5 лепестками (5:3)" },
+  "harmono_preset_rose75": { "message": "Роза с 7 лепестками (7:5)" },
+  "harmono_preset_rose85": { "message": "Плотная роза (8:5)" },
+  "harmono_preset_lace": { "message": "Кружевной узор" },
+  "harmono_preset_gold": { "message": "Золотая роза" },
+  "harmono_preset_wild": { "message": "Хаотичный и плотный узор" },
+
   "hilbert_eyebrow": { "message": "Рекурсивная кривая, заполняющая пространство" },
   "hilbert_title": { "message": "Кривая Гильберта" },
   "hilbert_preset_classic_circuit": { "message": "Изумрудная схема" },
@@ -217,7 +265,6 @@
   "hilbert_preset_violet_web": { "message": "Фиолетовая паутина" },
   "hilbert_preset_fire_flow": { "message": "Огненный поток" },
 
-  "hopalong_canvas_aria": { "message": "Аттрактор Хопалонга" },
   "hopalong_eyebrow": { "message": "Хопалонг Барри Мартина" },
   "hopalong_title": { "message": "Аттрактор Хопалонга" },
   "hopalong_preset_standard": { "message": "Классический Хопалонг" },
@@ -229,7 +276,6 @@
   "hopalong_preset_vortex": { "message": "Пространственный вихрь" },
   "hopalong_preset_crystal": { "message": "Кристаллическая структура" },
 
-  "ikeda_canvas_aria": { "message": "Аттрактор Икеды" },
   "ikeda_eyebrow": { "message": "Динамический аттрактор Икеды" },
   "ikeda_title": { "message": "Аттрактор Икеды" },
   "ikeda_preset_whirlpool": { "message": "Глубоководный водоворот" },
@@ -245,7 +291,6 @@
   "ikeda_preset_typhoon": { "message": "Глаз тайфуна" },
   "ikeda_preset_gyre": { "message": "Циркулирующий вихрь" },
 
-  "julia_canvas_aria": { "message": "Множество Жюлиа" },
   "julia_eyebrow": { "message": "Взгляд изнутри на множество Мандельброта" },
   "julia_title": { "message": "Множество Жюлиа" },
   "julia_preset_golden": { "message": "Золотое сечение" },
@@ -257,7 +302,6 @@
   "julia_preset_cauliflower": { "message": "Цветная капуста" },
   "julia_preset_clouds": { "message": "Вихри облаков" },
 
-  "koch_canvas_aria": { "message": "Снежинка Коха" },
   "koch_eyebrow": { "message": "Рекурсивная геометрия" },
   "koch_title": { "message": "Снежинка Коха" },
   "koch_preset_icy": { "message": "Ледяной кристалл" },
@@ -265,7 +309,6 @@
   "koch_preset_golden": { "message": "Золотая чешуя" },
   "koch_preset_rainbow": { "message": "Радужный фрактал" },
 
-  "langtons_ant_canvas_aria": { "message": "Муравей Лэнгтона" },
   "langtons_ant_eyebrow": { "message": "Клеточный автомат" },
   "langtons_ant_title": { "message": "Муравей Лэнгтона" },
   "langtons_ant_preset_classic": { "message": "Классический (бинарный)" },
@@ -274,7 +317,6 @@
   "langtons_ant_preset_diamond": { "message": "Растущий ромб" },
   "langtons_ant_preset_multi": { "message": "Разноцветный путь" },
 
-  "levy_canvas_aria": { "message": "C-кривая Леви" },
   "levy_eyebrow": { "message": "Рекурсивно складываемый фрактал" },
   "levy_title": { "message": "C-кривая Леви" },
   "levy_preset_icy": { "message": "Ледяной след пера" },
@@ -287,7 +329,15 @@
   "levy_preset_twisted_dragon": { "message": "Скрученный дракон" },
   "levy_preset_kaleidoscope_bloom": { "message": "Калейдоскопическое цветение" },
 
-  "lissajous_canvas_aria": { "message": "Фигура Лиссажу" },
+  "licht_eyebrow": { "message": "Фигура Лихтенберга · Диэлектрический пробой" },
+  "licht_title": { "message": "Фигура Лихтенберга" },
+  "licht_preset_starburst_fine": { "message": "Тонкий «звездный взрыв»" },
+  "licht_preset_starburst_thick": { "message": "Плотный «звездный взрыв»" },
+  "licht_preset_strike_fine": { "message": "Тонкий разряд" },
+  "licht_preset_strike_thick": { "message": "Плотный разряд" },
+  "licht_preset_mossy": { "message": "Моховидный разряд" },
+  "licht_preset_ink": { "message": "Чернильный «звездный взрыв»" },
+
   "lissajous_eyebrow": { "message": "Гармонические колебания" },
   "lissajous_title": { "message": "Фигура Лиссажу" },
   "lissajous_preset_classic": { "message": "Гармонический баланс" },
@@ -298,7 +348,6 @@
   "lissajous_preset_lattice": { "message": "Гармоническая решетка" },
   "lissajous_preset_weave": { "message": "Звездное плетение" },
 
-  "lorenz_canvas_aria": { "message": "Аттрактор Лоренца" },
   "lorenz_eyebrow": { "message": "Эффект бабочки" },
   "lorenz_title": { "message": "Аттрактор Лоренца" },
   "lorenz_preset_classic": { "message": "Классическая бабочка" },
@@ -308,11 +357,19 @@
   "lorenz_preset_storm": { "message": "Мощный шторм" },
   "lorenz_preset_galaxy": { "message": "Двойная звездная система" },
 
-  "mandelbrot_canvas_aria": { "message": "Множество Мандельброта" },
+  "magnet_eyebrow": { "message": "Фракталы магнитного маятника: хаос и области притяжения" },
+  "magnet_title": { "message": "Фракталы магнитного маятника" },
+  "magnet_preset_triangle": { "message": "Три магнита" },
+  "magnet_preset_square": { "message": "Четыре магнита" },
+  "magnet_preset_pentagon": { "message": "Пять магнитов" },
+  "magnet_preset_hexagon": { "message": "Шесть магнитов" },
+  "magnet_preset_calm": { "message": "Спокойный режим (сильное затухание)" },
+  "magnet_preset_wild": { "message": "Активный режим (слабое затухание)" },
+  "magnet_preset_mono": { "message": "Монохромный режим (три магнита)" },
+
   "mandelbrot_eyebrow": { "message": "Простое множество Мандельброта" },
   "mandelbrot_title": { "message": "Мандельброт" },
 
-  "newton_canvas_aria": { "message": "Фрактал Ньютона" },
   "newton_eyebrow": { "message": "Итерация поиска корней" },
   "newton_title": { "message": "Фрактал Ньютона" },
   "newton_preset_classic": { "message": "Классические корни" },
@@ -324,9 +381,8 @@
   "newton_preset_transcendental": { "message": "Синусоиды" },
   "newton_preset_inverted": { "message": "Инвертированная глубина" },
 
-  "noise_title": { "message": "Поле потока шума" },
   "noise_eyebrow": { "message": "Генеративное искусство" },
-  "noise_canvas_aria": { "message": "Поле потока шума" },
+  "noise_title": { "message": "Поле потока шума" },
   "noise_preset_nebula": { "message": "Туманность" },
   "noise_preset_wind": { "message": "Штормовой ветер" },
   "noise_preset_vortex": { "message": "Глубоководный вихрь" },
@@ -336,7 +392,16 @@
   "noise_preset_turbulence": { "message": "Хаотичная турбулентность" },
   "noise_preset_aurora": { "message": "Полярное сияние" },
 
-  "penrose_canvas_aria": { "message": "Penrose Paving" },
+  "pendulum_wave_eyebrow": { "message": "Волна маятников · Простой маятник" },
+  "pendulum_wave_title": { "message": "Волна маятников" },
+  "pendulum_wave_preset_classic": { "message": "Классическая волна маятников" },
+  "pendulum_wave_preset_ribbon": { "message": "Лента" },
+  "pendulum_wave_preset_hanging": { "message": "Подвешенные маятники" },
+  "pendulum_wave_preset_sparse": { "message": "Разреженный ряд" },
+  "pendulum_wave_preset_slow": { "message": "Медленная волна" },
+  "pendulum_wave_preset_aurora": { "message": "Маятники «Аврора»" },
+  "pendulum_wave_preset_dense": { "message": "Плотное переплетение" },
+
   "penrose_eyebrow": { "message": "Апериодическая мозаика" },
   "penrose_title": { "message": "Penrose Paving" },
   "penrose_preset_classic": { "message": "Классический золотой и синий" },
@@ -351,7 +416,6 @@
   "penrose_preset_breathing": { "message": "Дыхание света и тени" },
   "penrose_preset_kaleidscope": { "message": "Все виды цветов" },
 
-  "phyllotaxis_canvas_aria": { "message": "Филлотаксис Фибоначчи" },
   "phyllotaxis_eyebrow": { "message": "Математическая ботаника" },
   "phyllotaxis_title": { "message": "Филлотаксис Фибоначчи" },
   "phyllotaxis_preset_seed": { "message": "Медленно растущий подсолнух" },
@@ -364,7 +428,6 @@
   "phyllotaxis_preset_ripple": { "message": "Муаровая рябь" },
   "phyllotaxis_preset_cloud": { "message": "Квантовое облако" },
 
-  "pythagoras_canvas_aria": { "message": "Дерево Пифагора" },
   "pythagoras_eyebrow": { "message": "Рекурсивная геометрия" },
   "pythagoras_title": { "message": "Дерево Пифагора" },
   "pythagoras_preset_classic": { "message": "Симметричный лес" },
@@ -375,7 +438,6 @@
   "pythagoras_preset_ocean": { "message": "Глубины океана" },
   "pythagoras_preset_fire": { "message": "Пылающий огонь" },
 
-  "rd_canvas_aria": { "message": "Система «реакция-диффузия»" },
   "rd_eyebrow": { "message": "Формирование узора" },
   "rd_title": { "message": "Система «реакция-диффузия»" },
   "rd_preset_coral": { "message": "Рост: Коралл" },
@@ -384,7 +446,6 @@
   "rd_preset_spots": { "message": "Форма: Пятна" },
   "rd_preset_unstable": { "message": "Хаос: Нестабильность" },
 
-  "rose_canvas_aria": { "message": "Кривая розы/Муаровая роза" },
   "rose_eyebrow": { "message": "Синус полярных координат и роза Мора" },
   "rose_title": { "message": "Кривая розы" },
   "rose_preset_trifolium": { "message": "Классическая нить из трехлистной розы" },
@@ -396,7 +457,6 @@
   "rose_preset_interlaced_bloom": { "message": "Переплетающиеся линии цветущей розы" },
   "rose_preset_lace_flower": { "message": "кружевная цветочная роза" },
 
-  "sierpinski_canvas_aria": { "message": "Ковёр Серпинского" },
   "sierpinski_eyebrow": { "message": "Рекурсивное деление квадрата" },
   "sierpinski_title": { "message": "Ковёр Серпинского" },
   "sierpinski_preset_classic_gold": { "message": "Золотая матрица" },
@@ -406,7 +466,6 @@
   "sierpinski_preset_fire_matrix": { "message": "Огненная матрица" },
   "sierpinski_preset_violet_lattice": { "message": "Фиолетовая решетка" },
 
-  "sierpinski_tri_canvas_aria": { "message": "Треугольник Серпинского" },
   "sierpinski_tri_eyebrow": { "message": "Рекурсивное разбиение треугольника" },
   "sierpinski_tri_title": { "message": "Треугольник Серпинского" },
   "sierpinski_tri_preset_golden": { "message": "Золотая пирамида" },
@@ -416,7 +475,6 @@
   "sierpinski_tri_preset_fire": { "message": "Пылающая вершина" },
   "sierpinski_tri_preset_violet": { "message": "Фиолетовая призма" },
 
-  "spirograph_canvas_aria": { "message": "Спирограф (гипотрохоида)" },
   "spirograph_eyebrow": { "message": "Геометрический спирограф" },
   "spirograph_title": { "message": "Спирограф" },
   "spirograph_preset_classic_star": { "message": "Классическая звезда" },
@@ -428,11 +486,31 @@
   "spirograph_preset_fire_blossom": { "message": "Огненный цветок" },
   "spirograph_preset_violet_vortex": { "message": "Фиолетовый вихрь" },
 
-  "voronoi_canvas_aria": { "message": "Диаграмма Вороного" },
+  "three_body_eyebrow": { "message": "Задача трех тел · Гравитация" },
+  "three_body_title": { "message": "Задача трех тел" },
+  "three_body_preset_figure8": { "message": "Орбита «восьмерка»" },
+  "three_body_preset_butterfly": { "message": "Бабочка" },
+  "three_body_preset_moth": { "message": "Мотылек" },
+  "three_body_preset_yinyang": { "message": "Инь-ян" },
+  "three_body_preset_dragonfly": { "message": "Стрекоза" },
+  "three_body_preset_lagrange": { "message": "Треугольник Лагранжа" },
+  "three_body_preset_pythagorean": { "message": "Пифагорова задача трех тел" },
+  "three_body_preset_chaos": { "message": "Случайные начальные значения" },
+
   "voronoi_eyebrow": { "message": "Пространственное разбиение" },
   "voronoi_title": { "message": "Диаграмма Вороного" },
   "voronoi_preset_mosaic": { "message": "Классическая мозаика" },
   "voronoi_preset_cellular": { "message": "Ячеистая структура" },
   "voronoi_preset_nodes": { "message": "Узлы сети" },
-  "voronoi_preset_shards": { "message": "Призматические осколки" }
+  "voronoi_preset_shards": { "message": "Призматические осколки" },
+
+  "wave_eyebrow": { "message": "Интерференция волн · Суперпозиция источников волн" },
+  "wave_title": { "message": "Интерференция волн" },
+  "wave_preset_pair": { "message": "Классическая пара источников" },
+  "wave_preset_widepair": { "message": "Пара источников с широким разносом" },
+  "wave_preset_trio": { "message": "Три источника" },
+  "wave_preset_quad": { "message": "Четыре источника" },
+  "wave_preset_ember": { "message": "Пара источников «Угольки»" },
+  "wave_preset_diverging": { "message": "Красно-синяя контрастная пара источников" },
+  "wave_preset_slowtrio": { "message": "Медленные три источника" }
 }

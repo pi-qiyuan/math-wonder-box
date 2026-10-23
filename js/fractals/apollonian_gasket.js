@@ -280,7 +280,7 @@
       randomize,
       reset,
       formula: "(∑kᵢ)² = 2∑kᵢ²",
-      // explanationUrl: "explanations/apollonian_gasket.html",
+      explanationUrl: "/tools/math-wonder-box/apollonian-gasket.html",
       get currentNameKey() {
         return activePreset.nameKey;
       }

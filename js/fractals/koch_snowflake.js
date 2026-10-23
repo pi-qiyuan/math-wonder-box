@@ -185,8 +185,8 @@
       get formula() { 
         return PRESETS[currentPresetIndex].formula;
       },
-      explanationUrl: "explanations/koch_snowflake.html",
       */
+      explanationUrl: "/tools/math-wonder-box/koch-snowflake.html",
     },
   };
 })(window);

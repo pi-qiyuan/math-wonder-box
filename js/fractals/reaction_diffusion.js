@@ -61,6 +61,13 @@
   const MAX_SIM_DIM = 512;
   let simWidth = 0;
   let simHeight = 0;
+  // What to draw where the view reaches outside the simulation domain
+  // (e.g. when zoomed out, which every preset does by default via
+  // defaultScale = 2). The simulation is a torus, so:
+  //   "tile"       - wrap around and show the pattern repeating (default;
+  //                  matches the simulation's own boundary behaviour)
+  //   "background" - draw plain background colour outside one domain
+  const OUT_OF_RANGE_MODE = "tile";
   let isPageVisible = true;
   // Timer-based auto-reset: this discretization tends to develop the
   // axis-aligned square/line artifact once a pattern has grown large
@@ -121,8 +128,14 @@
 
     void main() {
       if (u_reset) {
-        float dist = distance(v_uv, vec2(0.5));
-        if (dist < u_seedRadius) {
+        // Measure distance with x scaled by the aspect ratio. The
+        // simulation grid has square texels but v_uv spans [0,1] on both
+        // axes regardless of aspect, so raw distance(v_uv, ...) would turn
+        // the seed into an ellipse on any non-square canvas.
+        // u_seedRadius is therefore a fraction of the simulation height.
+        vec2 d = v_uv - vec2(0.5);
+        d.x *= u_resolution.x / u_resolution.y;
+        if (length(d) < u_seedRadius) {
           gl_FragColor = vec4(1.0, 1.0, 0.0, 1.0);
         } else {
           gl_FragColor = vec4(1.0, 0.0, 0.0, 1.0);
@@ -135,22 +148,25 @@
       
       // Laplacian (3x3 kernel), sampled with wrap-around so the boundary
       // doesn't act like a mirror and generate artificial straight stripes.
-      // Weights use the more isotropic 1/6 (cardinal) / 1/12 (diagonal)
-      // discretization (ratio 2:1) rather than 0.2/0.05 (ratio 4:1). The
-      // steeper 4:1 ratio makes the front propagate noticeably faster
-      // along the grid axes than along the diagonals, which is a
-      // systematic bias -- not something random noise can cancel out --
-      // and is what was pulling the growing front into a square envelope
-      // with straight horizontal/vertical edges.
+      // Weights are 0.2 (cardinal) / 0.05 (diagonal), a 4:1 ratio. This is
+      // the most isotropic 3x3 stencil: its leading (4th-order) Taylor
+      // error term is proportional to the biharmonic operator, i.e. the
+      // u_xxyy coefficient is exactly twice the u_xxxx / u_yyyy
+      // coefficient. A 2:1 ratio (1/6, 1/12) is *less* isotropic -- there
+      // the u_xxyy coefficient is three times too large relative to the
+      // axis terms -- so fronts travel at different speeds along the grid
+      // axes and diagonals and the pattern drifts toward a square
+      // envelope. The weights plus the -center term sum to zero, so the
+      // stencil is properly normalized.
       vec4 lap = -center;
-      lap += sampleWrapped(u_texture, v_uv + vec2(texel.x, 0.0)) * (1.0/6.0);
-      lap += sampleWrapped(u_texture, v_uv - vec2(texel.x, 0.0)) * (1.0/6.0);
-      lap += sampleWrapped(u_texture, v_uv + vec2(0.0, texel.y)) * (1.0/6.0);
-      lap += sampleWrapped(u_texture, v_uv - vec2(0.0, texel.y)) * (1.0/6.0);
-      lap += sampleWrapped(u_texture, v_uv + vec2(texel.x, texel.y)) * (1.0/12.0);
-      lap += sampleWrapped(u_texture, v_uv - vec2(texel.x, texel.y)) * (1.0/12.0);
-      lap += sampleWrapped(u_texture, v_uv + vec2(texel.x, -texel.y)) * (1.0/12.0);
-      lap += sampleWrapped(u_texture, v_uv - vec2(texel.x, -texel.y)) * (1.0/12.0);
+      lap += sampleWrapped(u_texture, v_uv + vec2(texel.x, 0.0)) * 0.2;
+      lap += sampleWrapped(u_texture, v_uv - vec2(texel.x, 0.0)) * 0.2;
+      lap += sampleWrapped(u_texture, v_uv + vec2(0.0, texel.y)) * 0.2;
+      lap += sampleWrapped(u_texture, v_uv - vec2(0.0, texel.y)) * 0.2;
+      lap += sampleWrapped(u_texture, v_uv + vec2(texel.x, texel.y)) * 0.05;
+      lap += sampleWrapped(u_texture, v_uv - vec2(texel.x, texel.y)) * 0.05;
+      lap += sampleWrapped(u_texture, v_uv + vec2(texel.x, -texel.y)) * 0.05;
+      lap += sampleWrapped(u_texture, v_uv - vec2(texel.x, -texel.y)) * 0.05;
 
       float a = center.r;
       float b = center.g;
@@ -183,6 +199,7 @@
     uniform float u_scale;
     uniform float u_aspect;
     uniform bool u_debugRaw;
+    uniform bool u_tile;
     varying vec2 v_uv;
 
     void main() {
@@ -190,7 +207,20 @@
       uv.x += u_center.x / u_aspect;
       uv.y -= u_center.y;
 
-      float raw = texture2D(u_texture, uv).g;
+      vec3 colorA = u_isDark ? vec3(0.05, 0.06, 0.08) : vec3(0.97, 0.98, 0.99);
+
+      // The view can reach outside [0,1] (every preset zooms out via
+      // defaultScale). The texture is set to CLAMP_TO_EDGE, so sampling
+      // outside it would smear the edge texels outward as straight
+      // horizontal/vertical bands. Either wrap the coordinate (the
+      // simulation itself is a torus), or draw background outside the
+      // domain.
+      if (!u_tile && (uv.x < 0.0 || uv.x > 1.0 || uv.y < 0.0 || uv.y > 1.0)) {
+        gl_FragColor = u_debugRaw ? vec4(0.0, 0.0, 0.0, 1.0) : vec4(colorA, 1.0);
+        return;
+      }
+
+      float raw = texture2D(u_texture, fract(uv)).g;
 
       if (u_debugRaw) {
         // Debug visualization: show the raw b concentration directly as
@@ -211,7 +241,6 @@
       // correspond to real pattern (not numerical noise floor) get drawn.
       val = smoothstep(0.015, 0.35, val);
       
-      vec3 colorA = u_isDark ? vec3(0.05, 0.06, 0.08) : vec3(0.97, 0.98, 0.99);
       vec3 colorB = u_isDark ? vec3(0.0, 0.8, 0.9) : vec3(0.0, 0.4, 0.6);
       
       gl_FragColor = vec4(mix(colorA, colorB, val), 1.0);
@@ -286,6 +315,11 @@
   }
 
   function initGL(canvas) {
+    // A zero-sized canvas (e.g. display:none, not laid out yet) can't be
+    // simulated; bail out *before* touching gl so draw() simply retries on
+    // a later call instead of locking in a bogus simulation size.
+    if (canvas.width <= 0 || canvas.height <= 0) return false;
+
     gl = canvas.getContext("webgl", { preserveDrawingBuffer: true });
     if (!gl) return false;
 
@@ -319,9 +353,9 @@
     // biggest lever for GPU load. The render pass still draws to the full
     // canvas size; it just samples this smaller texture and (optionally)
     // benefits from linear filtering to avoid a blocky look.
-    const simScale = Math.min(1, MAX_SIM_DIM / Math.max(canvas.width, canvas.height));
-    simWidth = Math.max(64, Math.round(canvas.width * simScale));
-    simHeight = Math.max(64, Math.round(canvas.height * simScale));
+    const simSize = computeSimSize(canvas);
+    simWidth = simSize.w;
+    simHeight = simSize.h;
 
     // LINEAR filtering on the simulation texture is only safe without
     // restriction for UNSIGNED_BYTE textures. For FLOAT textures it
@@ -336,22 +370,6 @@
     textureA = createTexture(simWidth, simHeight, useLinearFilter);
     textureB = createTexture(simWidth, simHeight, useLinearFilter);
     frameBuffer = gl.createFramebuffer();
-
-    // Tiny offscreen target used to periodically estimate what fraction of
-    // the canvas is "filled" with active pattern, by reading back a small
-    // grayscale snapshot instead of the full-resolution texture (cheap).
-    fillCheckSize = 12;
-    fillCheckTexture = gl.createTexture();
-    gl.bindTexture(gl.TEXTURE_2D, fillCheckTexture);
-    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, fillCheckSize, fillCheckSize, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
-    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.NEAREST);
-    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.NEAREST);
-    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
-    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
-    fillCheckFrameBuffer = gl.createFramebuffer();
-    gl.bindFramebuffer(gl.FRAMEBUFFER, fillCheckFrameBuffer);
-    gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, fillCheckTexture, 0);
-    gl.bindFramebuffer(gl.FRAMEBUFFER, null);
 
     const verts = new Float32Array([-1,-1, 1,-1, -1,1, 1,-1, 1,1, -1,1]);
     vertexBuffer = gl.createBuffer();
@@ -394,6 +412,40 @@
     textureB = temp;
   }
 
+  // Simulation size for a given canvas: aspect ratio matches the canvas
+  // (so texels stay square), long side capped at MAX_SIM_DIM.
+  function computeSimSize(canvas) {
+    const scale = Math.min(1, MAX_SIM_DIM / Math.max(canvas.width, canvas.height));
+    return {
+      w: Math.max(1, Math.round(canvas.width * scale)),
+      h: Math.max(1, Math.round(canvas.height * scale))
+    };
+  }
+
+  // Keep the simulation textures in step with the canvas. Called from
+  // draw() and every tick(), so a resize or DPR change is picked up even if
+  // external code never calls draw() again. Returns false while the canvas
+  // has no usable size. On a size change the textures are re-allocated and
+  // the simulation restarts, since the old state can't be mapped onto a
+  // grid of a different shape without distorting it.
+  function syncSimSize(canvas) {
+    if (!gl) return false;
+    if (canvas.width <= 0 || canvas.height <= 0) return false;
+    const size = computeSimSize(canvas);
+    if (size.w === simWidth && size.h === simHeight) return true;
+
+    simWidth = size.w;
+    simHeight = size.h;
+    if (textureA) gl.deleteTexture(textureA);
+    if (textureB) gl.deleteTexture(textureB);
+    textureA = createTexture(simWidth, simHeight, useLinearFilter);
+    textureB = createTexture(simWidth, simHeight, useLinearFilter);
+    needsReset = true;
+    growthStartTime = null;
+    pauseEndTime = null;
+    return true;
+  }
+
   function updateSimulation(canvas) {
     gl.useProgram(programUpdate);
     const preset = PRESETS[currentPresetIndex];
@@ -432,14 +484,18 @@
       gl.bindTexture(gl.TEXTURE_2D, textureA);
       
       gl.uniform1i(uReset, needsReset ? 1 : 0);
-      gl.uniform1f(uSeed, time * 1000.0 + i * 97.0);
+      // Keep the seed small: it is added to pixel coordinates and run
+      // through a fract()-based hash in a float32 shader, so above ~2^14
+      // the fractional bits that make the hash look random are lost and
+      // the noise degrades into blocks.
+      gl.uniform1f(uSeed, (time * 1000.0 + i * 97.0) % 4096.0);
       gl.drawArrays(gl.TRIANGLES, 0, 6);
       
       needsReset = false;
       swapTextures();
     }
     gl.bindFramebuffer(gl.FRAMEBUFFER, null);
-    time += 1;
+    time = (time + 1) % 1000;
   }
 
   function render(canvas, view) {
@@ -453,6 +509,7 @@
     const uScale = gl.getUniformLocation(programRender, "u_scale");
     const uAspect = gl.getUniformLocation(programRender, "u_aspect");
     const uDebugRaw = gl.getUniformLocation(programRender, "u_debugRaw");
+    const uTile = gl.getUniformLocation(programRender, "u_tile");
     const aPos = gl.getAttribLocation(programRender, "a_pos");
 
     gl.enableVertexAttribArray(aPos);
@@ -470,6 +527,7 @@
     gl.uniform1f(uScale, view.scale * presetDefaultScale);
     gl.uniform1f(uAspect, aspect);
     gl.uniform1i(uDebugRaw, debugRawB ? 1 : 0);
+    gl.uniform1i(uTile, OUT_OF_RANGE_MODE === "tile" ? 1 : 0);
 
     gl.bindTexture(gl.TEXTURE_2D, textureA);
     gl.drawArrays(gl.TRIANGLES, 0, 6);
@@ -477,6 +535,13 @@
 
   function tick(canvas, timestamp) {
     if (!gl) return;
+
+    // Pick up canvas resizes; wait (but keep the loop alive) while the
+    // canvas has no size.
+    if (!syncSimSize(canvas)) {
+      animationId = requestAnimationFrame(ts => tick(canvas, ts));
+      return;
+    }
 
     if (pauseEndTime !== null) {
       if (timestamp >= pauseEndTime) {
@@ -525,7 +590,7 @@
     }
     ensureVisibilityListener(canvas);
     isPageVisible = !document.hidden;
-    render(canvas, currentView);
+    if (syncSimSize(canvas)) render(canvas, currentView);
     if (!animationId && isPageVisible) {
       animationId = requestAnimationFrame(ts => tick(canvas, ts));
     }
@@ -553,6 +618,8 @@
     textureB = null;
     frameBuffer = null;
     vertexBuffer = null;
+    simWidth = 0;
+    simHeight = 0;
     needsReset = true;
     time = 0;
     growthStartTime = null;

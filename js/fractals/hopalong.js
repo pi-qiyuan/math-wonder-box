@@ -266,7 +266,7 @@
       reset,
       randomize,
       formula: "xₙ₊₁ = yₙ - sign(xₙ)√(abs(bxₙ - c)), yₙ₊₁ = a - xₙ",
-      // explanationUrl: "explanations/hopalong.html",
+      explanationUrl: "/tools/math-wonder-box/hopalong.html",
     },
   };
 })(window);

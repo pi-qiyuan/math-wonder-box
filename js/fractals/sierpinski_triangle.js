@@ -169,7 +169,7 @@
         return PRESETS[currentPresetIndex].formula;
       },
       */
-      // explanationUrl: "explanations/sierpinski_triangle.html",
+      explanationUrl: "/tools/math-wonder-box/sierpinski-triangle.html",
     },
   };
 })(window);

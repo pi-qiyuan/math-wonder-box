@@ -1,16 +1,60 @@
-# 📦 Math Wonder Box: The Beauty of Fractals and New Tab Page
+# 📦 Science Wonder Box: A New Tab for Exploring the Beauty of Math and Physics
 
-Encounter the beauty of mathematics every time you open a new tab. Each new tab becomes a chance encounter with the order of the universe. It runs unobtrusively in the background—no action required—ready to spark inspiration at any moment.
+Encounter scientific principles every time you open a new tab. Each new tab becomes a journey into the order of the universe—effortless, lightweight, and always present, bringing mathematics, physics, and natural phenomena right before your eyes.
 
 -----------------------------------
 
-"Math Wonder Box" transforms your browser's new tab page into an ever-open gallery of mathematical art. Powered by high-performance dynamic rendering technology, it showcases classic mathematical marvels such as the Mandelbrot set, the Lorenz attractor, and Fibonacci trees—making every new tab a unique encounter with the order of the universe.
+"Science Wonder Box" transforms your browser’s new tab page into an ever-open museum of scientific discovery.
 
-This is not merely a visual feast, but a window into the world of mathematics. You need no prior mathematical background; every fractal and dynamical system is accompanied by accessible explanations in both Chinese and English, using everyday language to tell the stories behind the visuals: Why do sunflower seeds follow the golden angle? How exactly does the butterfly effect arise? Why can a single fern leaf be fully described by just four lines of equations? The answers to these questions lie hidden within each dynamic graphic, waiting for you to discover them. Whether you are a math enthusiast, a designer, a student, or simply someone curious about the world, you will find fresh inspiration with every visit.
+Powered by high-performance dynamic rendering, it showcases a variety of scientific wonders—from mathematical fractals and chaotic systems to physical simulations and the laws of nature:  
+Explore everything from infinitely recursive fractal structures to the strange, complex trajectories found in chaotic systems;  
+Witness the random motion of microscopic particles, or the grand-scale interplay of gravity and waves.
 
-## 🎉 v1.1.0 Update: Three New Attractors Added
+Every new tab is an encounter with the laws of science. It is more than just a visual feast; it is a window into the scientific world.
 
-We have added three classic attractors—Gumowski-Mira, De Jong, and Ikeda—further expanding our family of dynamical systems. From particle accelerator orbit stability to nonlinear optical resonators, each equation reveals a unique facet of deterministic chaos across diverse fields; we invite you to continue exploring the myriad possibilities of mathematical beauty.
+You don’t need any specialized background—each model comes with an accessible, bilingual (Chinese and English) explanation, intuitively revealing the scientific principles hidden behind the visuals:  
+Why do simple rules give rise to complex structures?  
+How can deterministic systems lead to unpredictable futures?  
+Why does random motion eventually coalesce into stable patterns?  
+Why do textures, ripples, and life forms in nature often look so similar?
+
+The answers to these questions are woven into every dynamic evolution.  
+Whether you are a student, a teacher, a science enthusiast, or simply someone with a curious mind, you will find new inspiration with every single tab you open.
+
+## 🎉 v2.0.0 Update: Science Wonder Boxes Unlocked – The Physical World Arrives
+
+From the beauty of mathematics to the laws of nature, our "Science Wonder Boxes" have received a major upgrade. We’ve introduced a new "Physics" category, transforming classic physical phenomena into interactive, dynamic experiments.
+
+You can:
+- Adjust parameters like gravity, friction, and elasticity to observe how the laws of motion shift;
+- Explore how waves, vibrations, and harmonics create intricate patterns;
+- Experience the extreme sensitivity of chaotic systems to initial conditions;
+- Discover how simple rules can evolve into complex structures.
+
+Each model serves as a miniature scientific experiment:  
+Tweak the parameters and observe the results;  
+Pose questions and uncover underlying patterns;  
+Gain an intuitive grasp of the mathematics and physics governing the natural world through hands-on exploration.
+
+Science is more than just formulas in a textbook—it’s a dynamic, unfolding spectacle.
+
+## 🔬 Science Wonder Box: Exploring the Beauty of Patterns
+
+The Science Wonder Box offers several avenues for exploration:
+
+📐 The Mathematical World
+
+Delve into fractal geometry, chaotic dynamical systems, recursive structures, and mathematical art. Mathematics reveals that simple formulas can give rise to infinitely complex worlds.
+
+⚛️ The Physical World
+
+Investigate mechanics, wave phenomena, electromagnetism, stochastic processes, and complex systems. Physics shows us that the myriad changes in the universe all stem from fundamental underlying laws.
+
+🌱 Simulating Nature
+
+Use computational models to observe natural phenomena such as growth, diffusion, and self-organization. Nature teaches us that complexity does not necessarily require complex rules.
+
+Through intuitive and interactive experiences, the Science Wonder Box invites everyone to observe patterns, pose questions, and uncover the order hidden within the natural world.
 
 ## 🎨 Mathematics Encyclopedia: Discovering the Beauty of Infinity
 
@@ -84,35 +128,69 @@ The following is an introduction to the mathematical models built into the plugi
 
 * ✨ **Ikeda Attractor** — Light dancing in chaos. Stemming from research into nonlinear optical resonators, this equation simulates the phase drift that occurs as laser light repeatedly reflects within a cavity, tracing swirling, storm-like patterns that rotate in layers and unveil the mysteries of deterministic chaos in optical systems.
 
+## ⚛️ Physics Encyclopedia: Exploring the Laws of Nature
+
+Below is an introduction to the physics models built into this plugin:
+
+* ✨ **Gravity Pinball** — A Laboratory for Force and Motion: Adjust gravity, elasticity, and friction to observe how a ball behaves in worlds governed by different rules. This simple sphere serves as a gateway to understanding classical mechanics—covering force, velocity, collisions, and energy transformation.
+
+* ✨ **DLA (Diffusion-Limited Aggregation)** — Natural Forms from Randomness: This model demonstrates how complex structures emerge from random motion. Tiny particles move stochastically and attach themselves to an existing structure; through these simple rules, intricate patterns resembling tree branches, coral, or crystals take shape.
+
+* ✨ **Double Pendulum** — A Chaotic Dance: Two pendulums linked together move in tandem. While governed by straightforward physical laws, the system produces highly complex trajectories that are impossible to predict over the long term.
+
+* ✨ **Fourier Circles** — Mathematical Codes in Rotation: By superimposing circular motions of varying sizes and speeds, simple individual circles combine to trace out complex, elaborate shapes.
+
+* ✨ **Galton Board** — Patterns within Randomness: As balls cascade through an array of pegs, each collision sends them randomly to the left or right. While the path of any single ball is unpredictable, a large number of trials reveals a stable, consistent probability distribution.
+
+* ✨ **Harmonograph** — Art Created by Vibration: This model overlays periodic motions of different frequencies. Simple sinusoidal vibrations combine to produce complex, elegant patterns—bridging the worlds of mathematics, music, acoustics, and physical oscillation.
+
+* ✨ **Lichtenberg Figures** — Textures Left by Lightning: This simulates how an electric current spreads through an insulating medium in search of a path. The current travels along complex routes, ultimately forming fractal structures that resemble lightning bolts or tree branches.
+
+* ✨ **Magnetic Pendulum Fractals** — The Boundaries of Chaos: In a system featuring multiple magnets, a ball is eventually drawn toward one of them. Even the slightest change in the ball's starting position can lead to a completely different outcome, with fascinating fractal boundaries emerging between the various "attraction zones."
+
+* ✨ **Pendulum Waves** — Oscillations within Order: A series of pendulums with varying periods are set in motion simultaneously. Initially appearing chaotic, they gradually evolve into organized, ever-changing wave patterns.
+
+* ✨ **The Three-Body Problem** — Unpredictability in Gravitational Systems: Three celestial bodies move under the influence of their mutual gravitational pull. While the laws governing each individual motion are simple and clear, the complex interactions between the three objects make long-term prediction exceptionally difficult.
+
+* ✨ **Wave Interference** — A New Reality Upon Convergence: Waves originating from multiple sources overlap. This phenomenon reveals the principles of superposition within the world of waves.
+
+* ✨ **Newton’s Cradle** — A Classic Experiment in Energy Transfer: When a sphere at one end is lifted and released, its momentum and energy are transmitted through a series of collisions, causing a sphere at the opposite end to move. This simple apparatus demonstrates one of the most fundamental conservation laws in physics.
+
+* ✨ **Planetary Orbits** — A Cosmic Dance in Gravity: Under the gravitational pull of a star, planets move continuously along their respective orbits. Planetary orbits illustrate how simple gravitational laws shape the cosmic order.
+
 ## 🌟 Key Features
 
-* 🎨 **Dynamic Mathematical Visualizations**
+* 🎨 **Dynamic Scientific Visualization**
 
-    Covering diverse mathematical fields—including fractal geometry, chaotic dynamical systems, natural growth models, and harmonic curves—each dynamic model is meticulously crafted to be visually stunning yet mathematically authentic. Enjoy smooth panning and high-precision zooming as you freely explore the infinite details of every fractal.
+    Covers a wide range of scientific domains, including mathematical fractals, chaotic dynamical systems, physical simulations, and natural growth models.  
+    Each model is meticulously crafted—visually stunning and scientifically accurate.  
+    Through real-time computation and dynamic rendering, abstract formulas and natural laws are transformed into intuitive, unfolding processes.  
+    Supports fluid panning, zooming, and interactive exploration, allowing you to uncover every detail hidden beneath the underlying patterns.
 
-* 📖 **Built-in Math Encyclopedia**
+* 📖 **Integrated Scientific Encyclopedia**
 
-    Each model comes with an accessible explanation; no prior mathematical knowledge is required to appreciate the stories behind the shapes. Discover fascinating concepts like chaos theory, the golden ratio, and iterative systems naturally while enjoying the visual beauty.
+    Every model comes with an accessible, easy-to-understand explanation. As you enjoy the visual beauty, you’ll naturally gain insight into key concepts in mathematics, physics, and the natural sciences.
 
-* 🎛️ **Rich Artistic Presets**
+* 🎛️ **Rich Exploration Modes**
 
-    Each model includes a variety of exquisite presets, allowing you to switch visual styles instantly and find the look that captivates you. You can also freely adjust parameters to create your own unique visual compositions.
+    Each model includes a variety of built-in presets. Switch between different visual effects with a single click to observe how the underlying patterns evolve. Scientific exploration is more than just watching—it’s about active discovery.
 
 * ⚡ **Exceptional Performance**
 
-    Powered by dual Canvas 2D and WebGL engines, the system delivers real-time GPU rendering for complex models. It automatically optimizes frame rates during interaction and renders high-precision details when idle—ensuring a seamless, lag-free experience.
+    Powered by dual engines—Canvas 2D and WebGL—the platform delivers real-time GPU rendering for complex models. Frame rates are automatically optimized during interaction, while high-precision details are rendered when the view is static. Experience seamless, fluid scientific models that run as smoothly as a live wallpaper.
 
 * 🧩 **Deeply Integrated Navigation**
 
-    Intelligently learns your browsing habits to display frequently visited sites as elegant floating cards. Combined with a streamlined search bar, the new tab page perfectly balances mathematical beauty with everyday utility.
+    More than just a hub for scientific discovery, this tool functions as a practical "New Tab" page. It intelligently surfaces your frequently visited websites via elegant, floating cards. A clean, minimalist search bar is also included, seamlessly blending your daily browsing with scientific exploration.
 
 * 🔄 **Flexible Mode Switching**
 
-    Switch to the native Chrome new tab page with a single click, or return to the 'Math Wonder Box' mode anytime via the extension popup. It integrates seamlessly into your workflow with zero friction.
+    Designed for everyday use, it sits lightly on your "New Tab" page. Each time you open a new tab, you’ll encounter a different mathematical marvel—unobtrusive and effortless.  
+    Switch back to the native Chrome "New Tab" page with a single click, or return to the "Science Wonder Box" mode via the extension’s pop-up menu. It integrates perfectly into your existing workflow with zero friction.
 
-* 🖼️ **Ultimate Aesthetic Customization**
+* 🖼️ **Exquisite Aesthetic Customization**
 
-    Seamlessly switch between dark and light modes, and capture the most beautiful mathematical moments as images at any time—preserving the beauty of the universe's order in every frame.
+    Toggle freely between light and dark modes. Capture and save your favorite mathematical moments as images—preserving the beauty of cosmic order, one frame at a time. Turn formulas into imagery, and transform natural laws into art.
 
 ### Installation
 
@@ -120,20 +198,20 @@ The following is an introduction to the mathematical models built into the plugi
 
 ## 📖 How to Use
 
-1. First Use: Simply open a new tab after installation to enter the world of mathematical art.
-2. Interactive Exploration: Click and drag on the canvas to pan the view; use the "+" and "-" buttons on the right-hand toolbar or your mouse wheel to zoom in and out.
-3. Switch Models: Click the "Next" or "Switch" button on the bottom toolbar to freely navigate between different mathematical wonders.
-4. Learn the Principles: Curious about the shapes? Click "Learn More" to read background information and formula explanations for the current mathematical model.
-5. Navigation Links: Click the "Common Links" icon in the top-right corner for quick access to your frequently visited websites.
-6. Revert to Default: Click "Restore Chrome Default New Tab" at the bottom of the page to switch back to the native interface.
+1. First Use: Simply open a new tab after installation to enter a world of scientific exploration.
+2. Interactive Exploration: Click and drag on the canvas to pan the view; use the "+" and "-" buttons on the right-hand toolbar—or your mouse wheel—to zoom in and out.
+3. Switch Models: Use the "Next" or "Switch" buttons on the bottom toolbar to navigate between different scientific models.
+4. Learn the Principles: Curious about a visual? Click "Learn More" to read background information and explore the formulas behind the current scientific model.
+5. Quick Links: Click the "Common Links" icon in the top-right corner to quickly access your frequently visited websites.
+6. Restore Default: Click "Restore Chrome Default New Tab" at the bottom of the page to return to the original, native interface.
 
 ## 🎨 Design Philosophy
 
-**The Beauty of Order**: Mathematics is far more than dry formulas; it is the fundamental visual language of the universe. We strive to transform complex equations into intuitive, striking visual experiences.
+**The Beauty of Order**: The universe is far from chaotic. From the rotation of galaxies to the growth of crystals, from the forms of life to the motion of particles—all are governed by underlying principles that are as simple as they are profound. "Science Wonder Box" seeks to translate these principles into a visual language that anyone can perceive and appreciate.
 
-**Instant Engagement**: Featuring full-canvas interaction, smooth transitions, and real-time parameter synchronization, we aim to eliminate any barriers between the user and the art of mathematics.
+**Intuitive Understanding**: Many scientific concepts are obscured by complex formulas or abstract terminology. Yet, when set in motion, chaos transforms into precise trajectories, fluctuations evolve into intricate patterns, and equations take on life-like structures. Visual representation serves as one of the most direct gateways to understanding science.
 
-**Sparking Inspiration**: Find a sense of calm through mathematical order during your workday, and ignite creative sparks amidst infinite fractal transformations.
+**Sparking Inspiration**: "Science Wonder Box" aims to do more than just convey knowledge; it seeks to carve out moments for exploration—watching a fractal unfold during a break from work, observing a chaotic system evolve while pondering a problem, or rediscovering the wonders of the world each time you open a new browser tab.
 
 ## 🗺️ Roadmap
 
@@ -147,6 +225,7 @@ We will continue to listen to user feedback and prioritize delivering the most h
 
 ## 💬 Feedback and Suggestions
 
-Designed for those who appreciate the beauty of mathematics! If there is a specific mathematical formula you would like to see visualized, or if you have any suggestions, please feel free to contact us. Your ideas could be featured in a future update.
+Our "Science Wonder Box" is designed for those with a curious mind and a fascination for the laws that govern our world. If there’s a particular scientific model you’d love to see included, or if you have any feedback or suggestions while using our products, please don’t hesitate to reach out.  
+Every idea you share could spark a new discovery in our next update.
 
-Explore mathematics and experience the timeless. 🚀
+Explore science, uncover the eternal. 🚀

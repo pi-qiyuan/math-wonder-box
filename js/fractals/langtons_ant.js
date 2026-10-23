@@ -179,7 +179,7 @@
       cleanup,
       randomize,
       reset,
-      // explanationUrl: "explanations/langtons_ant.html",
+      explanationUrl: "/tools/math-wonder-box/langtons-ant.html"
     },
   };
   
