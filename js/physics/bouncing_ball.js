@@ -77,10 +77,225 @@
       minR: 22,
       maxR: 44,
       view: { centerX: 0, centerY: 0, scale: 1 }
+    },
+    // ---- 太阳系天体：重力按 NASA Planetary Fact Sheet 的“与地球之比”取值（地球 = 1）----
+    // 只有 gravityY 来自实测数据；弹性 / 摩擦 / 半径 / 配色是为了让每个星球看起来各有特色而设定的。
+    // 气态 / 冰巨星没有固体表面，NASA 给出的是 1 巴大气压处的重力。
+    {
+      // classic 的完整拷贝（classic 本身保持不变），标准重力 9.80665 m/s²
+      id: "earth",
+      nameKey: "bouncing_ball_preset_earth",
+      paletteId: "classic", // 与 classic 共用同一套配色，这样参数栏的配色下拉框不需要重复的选项
+      gravityY: 1,
+      gravityX: 0,
+      restitution: 0.78,
+      friction: 0.005,
+      hasCeiling: false,
+      palette: ['#FF5733', '#33FF57', '#3357FF', '#F3FF33', '#FF33F3', '#33FFF0', '#FF8C00', '#9932CC'],
+      minR: 16,
+      maxR: 32,
+      view: { centerX: 0, centerY: 0, scale: 1 }
+    },
+    {
+      id: "mercury",
+      nameKey: "bouncing_ball_preset_mercury",
+      gravityY: 0.378, // 3.7 m/s²
+      gravityX: 0,
+      restitution: 0.8,
+      friction: 0.004,
+      hasCeiling: false,
+      palette: ['#8C8C8C', '#A9A9A9', '#6E6E6E', '#B5A79A', '#7A6F66', '#C4B5A5'],
+      minR: 18,
+      maxR: 34,
+      view: { centerX: 0, centerY: 0, scale: 1 }
+    },
+    {
+      id: "venus",
+      nameKey: "bouncing_ball_preset_venus",
+      gravityY: 0.907, // 8.9 m/s²
+      gravityX: 0,
+      restitution: 0.68,
+      friction: 0.012,
+      hasCeiling: false,
+      palette: ['#E8C36A', '#D9A441', '#F0D58C', '#C98B2B', '#E6B85C', '#B9741E'],
+      minR: 18,
+      maxR: 36,
+      view: { centerX: 0, centerY: 0, scale: 1 }
+    },
+    {
+      id: "jupiter",
+      nameKey: "bouncing_ball_preset_jupiter",
+      gravityY: 2.36, // 23.1 m/s²（1 巴处）
+      gravityX: 0,
+      restitution: 0.38,
+      friction: 0.035,
+      hasCeiling: false,
+      palette: ['#C99B6D', '#E3C9A2', '#A66B4B', '#F2E2C4', '#8C5A3C', '#D8B48A'],
+      minR: 24,
+      maxR: 46,
+      view: { centerX: 0, centerY: 0, scale: 1 }
+    },
+    {
+      id: "saturn",
+      nameKey: "bouncing_ball_preset_saturn",
+      gravityY: 0.916, // 9.0 m/s²（1 巴处）
+      gravityX: 0,
+      restitution: 0.66,
+      friction: 0.008,
+      hasCeiling: false,
+      palette: ['#E9D8A6', '#D4B96A', '#C2A25A', '#F5E6B8', '#B8945A', '#A98B4E'],
+      minR: 22,
+      maxR: 42,
+      view: { centerX: 0, centerY: 0, scale: 1 }
+    },
+    {
+      id: "uranus",
+      nameKey: "bouncing_ball_preset_uranus",
+      gravityY: 0.889, // 8.7 m/s²（1 巴处）
+      gravityX: 0,
+      restitution: 0.74,
+      friction: 0.005,
+      hasCeiling: false,
+      palette: ['#AFEEEE', '#7FDBDA', '#5FC9CC', '#B8F2F0', '#4AB3B8', '#9BE3E1'],
+      minR: 18,
+      maxR: 34,
+      view: { centerX: 0, centerY: 0, scale: 1 }
+    },
+    {
+      id: "neptune",
+      nameKey: "bouncing_ball_preset_neptune",
+      gravityY: 1.12, // 11.0 m/s²（1 巴处）
+      gravityX: 0,
+      restitution: 0.72,
+      friction: 0.006,
+      hasCeiling: false,
+      palette: ['#4169E1', '#3157C8', '#5B8DEF', '#1F3FA8', '#6FA8FF', '#274690'],
+      minR: 18,
+      maxR: 34,
+      view: { centerX: 0, centerY: 0, scale: 1 }
+    },
+    {
+      id: "pluto",
+      nameKey: "bouncing_ball_preset_pluto",
+      gravityY: 0.063, // 0.62 m/s²（NASA 现行数据表；旧版为 0.7）
+      gravityX: 0,
+      restitution: 0.9,
+      friction: 0.002,
+      hasCeiling: false,
+      palette: ['#D8C3A5', '#C8AD8E', '#EAD9C0', '#A68A6D', '#BFA88F', '#F1E4D0'],
+      minR: 20,
+      maxR: 38,
+      view: { centerX: 0, centerY: 0, scale: 1 }
+    },
+    // ---- 卫星 / 矮行星：重力数值是凭记忆填写的（未逐一核对），请自行核对后再使用 ----
+    // gravityY = 表面重力加速度 / 9.80665 m/s²；其余字段同样只是视觉设定。
+    {
+      id: "io", // 木卫一 Io
+      nameKey: "bouncing_ball_preset_io",
+      gravityY: 0.1831, // 1.796 m/s²
+      gravityX: 0,
+      restitution: 0.85,
+      friction: 0.003,
+      hasCeiling: false,
+      palette: ['#F2D13B', '#E8A317', '#C9791E', '#F5E79E', '#B5651D', '#E9C46A'],
+      minR: 16,
+      maxR: 32,
+      view: { centerX: 0, centerY: 0, scale: 1 }
+    },
+    {
+      id: "europa", // 木卫二 Europa
+      nameKey: "bouncing_ball_preset_europa",
+      gravityY: 0.134, // 1.314 m/s²
+      gravityX: 0,
+      restitution: 0.9,
+      friction: 0.001,
+      hasCeiling: false,
+      palette: ['#F1EBDD', '#D9CBB0', '#B58B6F', '#E8DCC6', '#A0694B', '#FAF5EA'],
+      minR: 18,
+      maxR: 34,
+      view: { centerX: 0, centerY: 0, scale: 1 }
+    },
+    {
+      id: "ganymede", // 木卫三 Ganymede
+      nameKey: "bouncing_ball_preset_ganymede",
+      gravityY: 0.1456, // 1.428 m/s²
+      gravityX: 0,
+      restitution: 0.85,
+      friction: 0.004,
+      hasCeiling: false,
+      palette: ['#8E8479', '#A69B8D', '#6F675E', '#B8AD9E', '#5E564E', '#9C9082'],
+      minR: 20,
+      maxR: 36,
+      view: { centerX: 0, centerY: 0, scale: 1 }
+    },
+    {
+      id: "callisto", // 木卫四 Callisto
+      nameKey: "bouncing_ball_preset_callisto",
+      gravityY: 0.1259, // 1.235 m/s²
+      gravityX: 0,
+      restitution: 0.8,
+      friction: 0.005,
+      hasCeiling: false,
+      palette: ['#5C5248', '#7A6E62', '#463E36', '#8C8073', '#3B342D', '#6B5F53'],
+      minR: 20,
+      maxR: 36,
+      view: { centerX: 0, centerY: 0, scale: 1 }
+    },
+    {
+      id: "titan", // 土卫六 Titan
+      nameKey: "bouncing_ball_preset_titan",
+      gravityY: 0.1379, // 1.352 m/s²
+      gravityX: 0,
+      restitution: 0.72,
+      friction: 0.008,
+      hasCeiling: false,
+      palette: ['#D9902F', '#E3A857', '#C27C22', '#F0C27A', '#A8651A', '#E8B06A'],
+      minR: 18,
+      maxR: 34,
+      view: { centerX: 0, centerY: 0, scale: 1 }
+    },
+    {
+      id: "triton", // 海卫一 Triton
+      nameKey: "bouncing_ball_preset_triton",
+      gravityY: 0.0794, // 0.779 m/s²
+      gravityX: 0,
+      restitution: 0.88,
+      friction: 0.001,
+      hasCeiling: false,
+      palette: ['#F4DDE0', '#E8C4CB', '#D9A7B4', '#F8EDEF', '#C98FA0', '#EBD3D8'],
+      minR: 16,
+      maxR: 30,
+      view: { centerX: 0, centerY: 0, scale: 1 }
+    },
+    {
+      id: "ceres", // 谷神星 Ceres
+      nameKey: "bouncing_ball_preset_ceres",
+      gravityY: 0.0275, // 0.27 m/s²
+      gravityX: 0,
+      restitution: 0.85,
+      friction: 0.003,
+      hasCeiling: false,
+      palette: ['#7D7A78', '#9C9995', '#5F5C5A', '#B8B4AE', '#4A4745', '#D8D5D0'],
+      minR: 14,
+      maxR: 28,
+      view: { centerX: 0, centerY: 0, scale: 1 }
+    },
+    {
+      id: "enceladus", // 土卫二 Enceladus
+      nameKey: "bouncing_ball_preset_enceladus",
+      gravityY: 0.0115, // 0.113 m/s²
+      gravityX: 0,
+      restitution: 0.92,
+      friction: 0.0005,
+      hasCeiling: false,
+      palette: ['#DDEFFA', '#C3E3F6', '#A9D8EE', '#EAF6FF', '#8FCBE8', '#F4FBFF'],
+      minR: 14,
+      maxR: 28,
+      view: { centerX: 0, centerY: 0, scale: 1 }
     }
   ];
 
-  const presetRandomizer = new TaboowRandomizer(PRESETS.length, 3);
+  const presetRandomizer = new TaboowRandomizer(PRESETS.length, 2);
   let currentPresetIndex = presetRandomizer.next();
   let activePreset = PRESETS[currentPresetIndex];
 
@@ -96,6 +311,79 @@
   let spawnTimer = null;
   let visibilityListenerBound = false;
   let mouseListenersBound = false;
+
+  // --- 自定义参数 ---
+  // 取值范围仅用于让输入保持在物理上合理、动画不会失控的区间。
+  const MIN_GRAVITY_Y = 0;   // 不允许负的竖直重力：没有天花板时球会飞出画面再也回不来
+  const MAX_GRAVITY_Y = 3;
+  const MAX_GRAVITY_X = 1;
+  const MAX_FRICTION = 0.2;
+  const MIN_RADIUS = 5;
+  const MAX_RADIUS = 80;     // 场上最多 100 个球，半径再大会严重堆叠、拖慢物理计算
+
+  function getCurrentParams() {
+    return {
+      gravityY: activePreset.gravityY,
+      gravityX: activePreset.gravityX,
+      restitution: activePreset.restitution,
+      friction: activePreset.friction,
+      hasCeiling: !!activePreset.hasCeiling,
+      minR: activePreset.minR,
+      maxR: activePreset.maxR,
+      // 配色沿用某个内置预设的调色板；内置预设自身的配色就是它自己的 id
+      palette: activePreset.paletteId ?? activePreset.id
+    };
+  }
+
+  // opts: { gravityY, gravityX, restitution, friction, hasCeiling, minR, maxR, palette }
+  // 缺省或无效的字段保持当前值。返回新的默认视图（用法与其他分形一致）。
+  function setCustomParams(opts, canvas) {
+    const base = activePreset;
+    const o = opts || {};
+
+    const num = (v, fallback, lo, hi, decimals) => {
+      const x = parseFloat(v);
+      const val = Math.min(hi, Math.max(lo, isFinite(x) ? x : fallback));
+      const f = Math.pow(10, decimals);
+      return Math.round(val * f) / f;
+    };
+
+    const gravityY = num(o.gravityY, base.gravityY, MIN_GRAVITY_Y, MAX_GRAVITY_Y, 3);
+    const gravityX = num(o.gravityX, base.gravityX, -MAX_GRAVITY_X, MAX_GRAVITY_X, 3);
+    const restitution = num(o.restitution, base.restitution, 0, 1, 2);
+    const friction = num(o.friction, base.friction, 0, MAX_FRICTION, 3);
+
+    let minR = num(o.minR, base.minR, MIN_RADIUS, MAX_RADIUS, 0);
+    let maxR = num(o.maxR, base.maxR, MIN_RADIUS, MAX_RADIUS, 0);
+    if (minR > maxR) [minR, maxR] = [maxR, minR];
+
+    let hasCeiling = o.hasCeiling === undefined ? !!base.hasCeiling : !!o.hasCeiling;
+    // 竖直重力为 0 时球一旦向上弹起就再也不会落回，没有天花板的话会全部飘出画面，
+    // 所以此时强制开启天花板（内置的“零重力”预设也是这样设计的）。
+    if (gravityY === 0) hasCeiling = true;
+
+    const paletteSource =
+      PRESETS.find(p => p.id === o.palette) ||
+      PRESETS.find(p => p.id === (base.paletteId ?? base.id)) ||
+      PRESETS[0];
+
+    activePreset = {
+      ...base,
+      gravityY, gravityX, restitution, friction, hasCeiling, minR, maxR,
+      palette: paletteSource.palette,
+      paletteId: paletteSource.id
+    };
+
+    if (engine) {
+      engine.gravity.y = activePreset.gravityY;
+      engine.gravity.x = activePreset.gravityX;
+    }
+
+    // 摩擦、弹性、半径、配色都是在球生成时确定的，已有的球不会改变，
+    // 所以直接重置场景（清空球、按新参数重建围墙、重新投球），让新参数立即整体生效。
+    reset();
+    return { ...activePreset.view };
+  }
 
   const WALL_THICKNESS = 100;
   const MAX_BALLS = 100;
@@ -581,8 +869,11 @@
       cleanup,
       randomize,
       reset,
+      getCurrentParams,
+      setCustomParams,
       get currentNameKey() { return activePreset.nameKey; },
       formula: "F = m · g,  e = v' / v",
+      explanationUrl: "/tools/physics-wonder-box/bouncing-ball.html",
     },
   };
 })(window);

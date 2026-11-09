@@ -502,6 +502,7 @@
       setCustomParams,
       get currentNameKey() { return activePreset.nameKey; },
       formula: "v = √(GM/r),  r̈ᵢ = −GM·r̂ᵢ + Σⱼ Gmⱼ(rⱼ−rᵢ)/|rⱼ−rᵢ|³",
+      explanationUrl: "/tools/physics-wonder-box/planetary-orbits.html",
     },
   };
 })(window);

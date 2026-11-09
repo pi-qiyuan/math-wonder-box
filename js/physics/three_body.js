@@ -686,6 +686,7 @@
       getDiagnostics,
       get currentNameKey() { return activePreset.nameKey; },
       formula: "r̈ᵢ = Σⱼ G mⱼ (rⱼ − rᵢ) / |rⱼ − rᵢ|³",
+      explanationUrl: "/tools/physics-wonder-box/three-body.html",
     },
   };
 })(window);

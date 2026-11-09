@@ -516,6 +516,7 @@
       getCurrentParams,
       setCustomParams,
       get currentNameKey() { return activePreset.nameKey; },
+      explanationUrl: "/tools/physics-wonder-box/dla-growth.html",
       //formula: "粒子随机游走,碰到结构就粘住(扩散限制聚集)",
     },
   };

@@ -572,6 +572,7 @@
       setCustomParams,
       get currentNameKey() { return activePreset.nameKey; },
       formula: "P(k) = C(N,k) · 0.5ᴺ",
+      explanationUrl: "/tools/physics-wonder-box/galton-board.html",
     },
   };
 })(window);

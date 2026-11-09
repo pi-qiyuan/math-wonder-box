@@ -531,6 +531,7 @@
       setCustomParams,
       get currentNameKey() { return activePreset.nameKey; },
       formula: "a = −k·r − b·v − Σᵢ c·(r−mᵢ)/(|r−mᵢ|²+d²)^1.5",
+      explanationUrl: "/tools/physics-wonder-box/magnetic-pendulum.html",
     },
   };
 })(window);

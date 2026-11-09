@@ -382,6 +382,7 @@
       setCustomParams,
       get currentNameKey() { return activePreset.nameKey; },
       formula: "x=Σ sin(fᵢt+pᵢ)e^-dt,  y=Σ sin(fᵢ′t+pᵢ′)e^-dt",
+      explanationUrl: "/tools/physics-wonder-box/harmonograph.html",
     },
   };
 })(window);

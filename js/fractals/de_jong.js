@@ -232,7 +232,7 @@
       randomize,
       reset,
       formula: "xₙ₊₁ = sin(a·yₙ) − cos(b·xₙ), yₙ₊₁ = sin(c·xₙ) − cos(d·yₙ)",
-      explanationUrl: "/tools/math-wonder-box/de_jong.html",
+      explanationUrl: "/tools/math-wonder-box/de-jong.html",
     },
   };
 })(window);

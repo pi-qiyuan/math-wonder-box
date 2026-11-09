@@ -457,6 +457,7 @@
       setCustomParams,
       get currentNameKey() { return activePreset.nameKey; },
       formula: "ωᵢ = 2π(N + i) / T,  L = g / ω²",
+      explanationUrl: "/tools/physics-wonder-box/pendulum-wave.html",
     },
   };
 })(window);

@@ -80,12 +80,103 @@
     return pts;
   }
 
+
+  // ---- 新增形状 ----------------------------------------------------------
+  // 画布缩放只看包围盒大小、不会自动居中,而轨迹的起点是坐标原点,所以新增
+  // 形状统一用 normalize() 把包围盒中心挪到原点、半宽缩放到 1,避免图案偏到
+  // 画布一角(限位线、纽结这类天然不对称的曲线尤其需要)。
+  function normalize(pts) {
+    let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+    for (const [x, y] of pts) {
+      minX = Math.min(minX, x); maxX = Math.max(maxX, x);
+      minY = Math.min(minY, y); maxY = Math.max(maxY, y);
+    }
+    const cx = (minX + maxX) / 2, cy = (minY + maxY) / 2;
+    const h = Math.max((maxX - minX) / 2, (maxY - minY) / 2) || 1;
+    return pts.map(([x, y]) => [(x - cx) / h, (y - cy) / h]);
+  }
+
+  function sampleParam(fn) {
+    const pts = [];
+    for (let i = 0; i < SAMPLE_N; i++) pts.push(fn((i / SAMPLE_N) * Math.PI * 2));
+    return normalize(pts);
+  }
+
+  // 三叶结的平面投影:x = sin t + 2 sin 2t,y = cos t − 2 cos 2t,只含 1、2 次谐波,
+  // 三个互相穿过的环,几项就能画出来。
+  function shapeTrefoil() {
+    return sampleParam(t => [Math.sin(t) + 2 * Math.sin(2 * t), Math.cos(t) - 2 * Math.cos(2 * t)]);
+  }
+
+  // 利萨如曲线 x = cos(a·t),y = sin(b·t),a、b 互质时最小周期正好是 2π。
+  function shapeLissajous(a, b) {
+    return sampleParam(t => [Math.cos(a * t), Math.sin(b * t)]);
+  }
+
+  // 带内圈的蚶线 r = 0.5 + cos θ:一个大圈里套着一个小圈。
+  function shapeLimacon() {
+    return sampleParam(t => {
+      const r = 0.5 + Math.cos(t);
+      return [r * Math.cos(t), r * Math.sin(t)];
+    });
+  }
+
+  // 鱼形线 x = cos t − sin²t/√2,y = sin t·cos t:一条自交的小鱼。
+  function shapeFish() {
+    return sampleParam(t => [Math.cos(t) - Math.pow(Math.sin(t), 2) / Math.SQRT2, Math.sin(t) * Math.cos(t)]);
+  }
+
+  // 花形 r = 1 + A·cos(n·θ):花瓣之间是平滑起伏,没有尖角,和锯齿圆(见上面的
+  // 注释)不一样,谐波衰减得很快。
+  function shapeFlower(petals, amp) {
+    return sampleParam(t => {
+      const r = 1 + amp * Math.cos(petals * t);
+      return [r * Math.cos(t), r * Math.sin(t)];
+    });
+  }
+
+  // 内摆线(Spirograph)z = e^{iu} + a·e^{−m·iu}:两个转轮反向叠加,得到 m+1 瓣
+  // 的花环。a 小于 1/m 时是圆润的花瓣,等于 1/m 时瓣尖变成尖角,大于 1/m
+  // 时每个瓣尖会多出一个小圈,这里取 m=5、a=0.32,是 6 个带小圈的花瓣。
+  function shapeSpiro(m, a) {
+    return sampleParam(u => [Math.cos(u) + a * Math.cos(m * u), Math.sin(u) - a * Math.sin(m * u)]);
+  }
+
+  // 五角星 {5/2}:一笔连起五个顶点(隔一个连一个),是少数带尖角的预设——
+  // 尖角处的高频分量衰减慢(约 1/n²),所以这个形状项数越多、角越尖,
+  // 适合拿来演示"圆越多越清晰"。240 能被 5 整除,每条边正好 48 个点。
+  function shapePentagram() {
+    const verts = [];
+    for (let j = 0; j < 5; j++) {
+      const a = -Math.PI / 2 + (2 * Math.PI * ((j * 2) % 5)) / 5;
+      verts.push([Math.cos(a), Math.sin(a)]);
+    }
+    const per = SAMPLE_N / 5;
+    const pts = [];
+    for (let e = 0; e < 5; e++) {
+      const [x0, y0] = verts[e], [x1, y1] = verts[(e + 1) % 5];
+      for (let i = 0; i < per; i++) {
+        const u = i / per;
+        pts.push([x0 + (x1 - x0) * u, y0 + (y1 - y0) * u]);
+      }
+    }
+    return normalize(pts);
+  }
+
   const SHAPES = {
     star:  { nameKey: "fourier_shape_star",  build: () => shapeStar(5, 1, 0.45) },
     heart: { nameKey: "fourier_shape_heart", build: () => shapeHeart() },
     infinity: { nameKey: "fourier_shape_infinity", build: () => shapeLemniscate() },
     rose5: { nameKey: "fourier_shape_rose5", build: () => shapeRose(5, Math.PI) },
-    rose4: { nameKey: "fourier_shape_rose4", build: () => shapeRose(2, Math.PI * 2) }
+    rose4: { nameKey: "fourier_shape_rose4", build: () => shapeRose(2, Math.PI * 2) },
+    rose3: { nameKey: "fourier_shape_rose3", build: () => shapeRose(3, Math.PI) },
+    trefoil: { nameKey: "fourier_shape_trefoil", build: () => shapeTrefoil() },
+    lissajous: { nameKey: "fourier_shape_lissajous", build: () => shapeLissajous(3, 2) },
+    limacon: { nameKey: "fourier_shape_limacon", build: () => shapeLimacon() },
+    fish: { nameKey: "fourier_shape_fish", build: () => shapeFish() },
+    flower: { nameKey: "fourier_shape_flower", build: () => shapeFlower(6, 0.35) },
+    spiro: { nameKey: "fourier_shape_spiro", build: () => shapeSpiro(5, 0.32) },
+    pentagram: { nameKey: "fourier_shape_pentagram", build: () => shapePentagram() }
   };
   const SHAPE_IDS = Object.keys(SHAPES);
 
@@ -95,7 +186,15 @@
     { id: "infin", shape: "infinity", k: K_DEFAULT, speed: 0.55,palette: "ocean",   view: { centerX: 0, centerY: 0, scale: 1 } },
     { id: "rose5", shape: "rose5",    k: K_DEFAULT, speed: 0.5, palette: "neon",    view: { centerX: 0, centerY: 0, scale: 1 } },
     { id: "rose4", shape: "rose4",    k: K_DEFAULT, speed: 0.5, palette: "gold",    view: { centerX: 0, centerY: 0, scale: 1 } },
-    { id: "starInk", shape: "star",   k: K_DEFAULT, speed: 0.4, palette: "ink",     view: { centerX: 0, centerY: 0, scale: 1 } }
+    { id: "starInk", shape: "star",   k: K_DEFAULT, speed: 0.4, palette: "ink",     view: { centerX: 0, centerY: 0, scale: 1 } },
+    { id: "trefoil", shape: "trefoil",   k: K_DEFAULT, speed: 0.5,  palette: "neon",    view: { centerX: 0, centerY: 0, scale: 1 } },
+    { id: "lissa",   shape: "lissajous", k: K_DEFAULT, speed: 0.5,  palette: "ocean",   view: { centerX: 0, centerY: 0, scale: 1 } },
+    { id: "limacon", shape: "limacon",   k: K_DEFAULT, speed: 0.55, palette: "sunset",  view: { centerX: 0, centerY: 0, scale: 1 } },
+    { id: "fish",    shape: "fish",      k: K_DEFAULT, speed: 0.6,  palette: "gold",    view: { centerX: 0, centerY: 0, scale: 1 } },
+    { id: "flower",  shape: "flower",    k: K_DEFAULT, speed: 0.45, palette: "rainbow", view: { centerX: 0, centerY: 0, scale: 1 } },
+    { id: "spiro",   shape: "spiro",     k: K_DEFAULT, speed: 0.4,  palette: "neon",    view: { centerX: 0, centerY: 0, scale: 1 } },
+    { id: "rose3",   shape: "rose3",     k: K_DEFAULT, speed: 0.5,  palette: "sunset",  view: { centerX: 0, centerY: 0, scale: 1 } },
+    { id: "pentagram", shape: "pentagram", k: 60,      speed: 0.45, palette: "ink",     view: { centerX: 0, centerY: 0, scale: 1 } }
   ];
 
   const presetRandomizer = typeof TaboowRandomizer === "function"
@@ -444,7 +543,7 @@
       getCurrentParams,
       setCustomParams,
       get currentNameKey() { return SHAPES[activePreset.shape].nameKey; },
-      formula: "z(θ) = Σ cₙ · e^{i n θ}",
+      explanationUrl: "/tools/physics-wonder-box/fourier-epicycles.html",
     },
   };
 })(window);

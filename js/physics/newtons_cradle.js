@@ -365,6 +365,7 @@
       getCurrentParams,
       setCustomParams,
       get currentNameKey() { return activePreset.nameKey; },
+      explanationUrl: "/tools/physics-wonder-box/newtons-cradle.html",
     },
   };
 })(window);

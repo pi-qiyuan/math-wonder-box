@@ -568,7 +568,7 @@
       reset,
       get currentNameKey() { return activePreset.nameKey; },
       formula: "d/dt(∂L/∂θ̇) = ∂L/∂θ",
-      // explanationUrl: "explanations/double_pendulum.html",
+      explanationUrl: "/tools/physics-wonder-box/double-pendulum.html",
     },
   };
 })(window);

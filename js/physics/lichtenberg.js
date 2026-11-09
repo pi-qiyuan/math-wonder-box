@@ -580,6 +580,7 @@
       setCustomParams,
       get currentNameKey() { return activePreset.nameKey; },
       formula: "∇²φ=0,  P(候选点) ∝ φ^η",
+      explanationUrl: "/tools/physics-wonder-box/lichtenberg.html",
     },
   };
 })(window);

@@ -653,7 +653,7 @@
       get currentNameKey() { return PRESETS[currentPresetIndex].nameKey; },
       draw, cleanup, randomize, reset, setDebugRaw,
       get formula() { return PRESETS[currentPresetIndex].formula; },
-      // explanationUrl: "explanations/reaction_diffusion.html",
+      explanationUrl: "/tools/math-wonder-box/reaction-diffusion.html",
     },
   };
 })(window);
