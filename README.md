@@ -21,22 +21,15 @@ Why do textures, ripples, and life forms in nature often look so similar?
 The answers to these questions are woven into every dynamic evolution.  
 Whether you are a student, a teacher, a science enthusiast, or simply someone with a curious mind, you will find new inspiration with every single tab you open.
 
-## 🎉 v2.0.0 Update: Science Wonder Boxes Unlocked – The Physical World Arrives
+## 🎉 v2.1.0 Update: 16 New Mathematics and Physics Models
 
-From the beauty of mathematics to the laws of nature, our "Science Wonder Boxes" have received a major upgrade. We’ve introduced a new "Physics" category, transforming classic physical phenomena into interactive, dynamic experiments.
+Science Wonder Box continues to grow with 9 new mathematical models and 7 new physics models, taking you from the mysteries of prime numbers and the Riemann zeta function to wavefunctions, energy levels, and interference in the quantum world.
 
-You can:
-- Adjust parameters like gravity, friction, and elasticity to observe how the laws of motion shift;
-- Explore how waves, vibrations, and harmonics create intricate patterns;
-- Experience the extreme sensitivity of chaotic systems to initial conditions;
-- Discover how simple rules can evolve into complex structures.
+The mathematics collection now includes the Ulam spiral, the Prime Number Theorem, the Euler product, and explorations of Riemann zeta zeros, the Mertens function, and Robin's criterion. Together, they reveal several connections between prime distribution and the Riemann Hypothesis.
 
-Each model serves as a miniature scientific experiment:  
-Tweak the parameters and observe the results;  
-Pose questions and uncover underlying patterns;  
-Gain an intuitive grasp of the mathematics and physics governing the natural world through hands-on exploration.
+The physics collection adds random matrices, a particle in a box, quantum billiards, the hydrogen atom's electron cloud, quantum tunneling, the quantum harmonic oscillator, and double-slit interference. These models make quantum states, energy quantization, and wavefunction interference easier to explore visually.
 
-Science is more than just formulas in a textbook—it’s a dynamic, unfolding spectacle.
+Explore these models interactively and discover surprising connections between number theory and the quantum world.
 
 ## 🔬 Science Wonder Box: Exploring the Beauty of Patterns
 
@@ -128,6 +121,24 @@ The following is an introduction to the mathematical models built into the plugi
 
 * ✨ **Ikeda Attractor** — Light dancing in chaos. Stemming from research into nonlinear optical resonators, this equation simulates the phase drift that occurs as laser light repeatedly reflects within a cavity, tracing swirling, storm-like patterns that rotate in layers and unveil the mysteries of deterministic chaos in optical systems.
 
+* ✨ **Ulam Spiral** — The geometric code of primes: Arrange integers in a square spiral and mark the primes to reveal striking diagonal lines, exposing structure hidden within their seemingly random distribution.
+
+* ✨ **Prime Number Theorem** — The pattern in prime density: The prime-counting staircase records how many primes are no greater than a given number. Although primes become less frequent as numbers grow, their overall count can be approximated by curves such as the logarithmic integral. The theorem describes this broad trend.
+
+* ✨ **Euler Product** — How primes build the integers: The Riemann zeta function can be written as a product of factors indexed by all primes. This form shows how the prime factorizations of integers combine into information about primes as a whole.
+
+* ✨ **Zeta Function Color Map** — A landscape of the complex plane: Map the values of the Riemann zeta function to colors to explore changes in magnitude and phase. The resulting patterns reveal its zeros and the structures around them.
+
+* ✨ **Zeta Function on the Critical Line** — Tracing the Riemann zeros: Along the critical line with real part 1/2, the zeta function varies and passes through a sequence of zeros. The Riemann Hypothesis states that all nontrivial zeros lie on this line.
+
+* ✨ **Zero Weave** — Building the prime staircase from waves: The nontrivial zeros of the Riemann zeta function contribute oscillating terms to the distribution of prime powers. Add these waves together to reveal details behind the prime-power staircase and the connection between zeros and primes.
+
+* ✨ **Mertens Function Random Walk** — A path shaped by prime factors: The Möbius function assigns +1, −1, or 0 to each integer according to its prime-factor structure. Adding these values in sequence produces the fluctuating Mertens function. It may look random, but follows a deterministic arithmetic rule and is connected to the Riemann Hypothesis.
+
+* ✨ **Robin's Criterion** — Testing the Riemann Hypothesis with divisor sums: Robin's inequality expresses the Riemann Hypothesis as a statement about the sum of an integer's divisors. Checking whether every integer greater than 5040 satisfies it offers another way to explore this famous conjecture.
+
+* ✨ **Zeros and Nuclear Energy Levels** — Number theory meets quantum physics: The statistics of spacings between Riemann zeta zeros resemble the energy-level distributions of complex quantum systems and heavy atomic nuclei, revealing a remarkable connection between primes and quantum physics.
+
 ## ⚛️ Physics Encyclopedia: Exploring the Laws of Nature
 
 Below is an introduction to the physics models built into this plugin:
@@ -157,6 +168,20 @@ Below is an introduction to the physics models built into this plugin:
 * ✨ **Newton’s Cradle** — A Classic Experiment in Energy Transfer: When a sphere at one end is lifted and released, its momentum and energy are transmitted through a series of collisions, causing a sphere at the opposite end to move. This simple apparatus demonstrates one of the most fundamental conservation laws in physics.
 
 * ✨ **Planetary Orbits** — A Cosmic Dance in Gravity: Under the gravitational pull of a star, planets move continuously along their respective orbits. Planetary orbits illustrate how simple gravitational laws shape the cosmic order.
+
+* ✨ **Random Matrices** — A statistical model for complex energy levels: When the details of a quantum system are too complex to calculate individually, random matrices with suitable symmetry can help study the statistical distribution of their eigenvalues. The matrix entries follow random rules, while the eigenvalues exhibit patterns such as level repulsion.
+
+* ✨ **Particle in a Box** — Quantized energy steps: A particle confined by boundaries is described by a wavefunction and can form only certain standing-wave patterns. Each pattern corresponds to an allowed energy, illustrating the discrete nature of energy in quantum systems.
+
+* ✨ **Quantum Billiards** — Classical paths and quantum energy levels: Follow a classical particle bouncing around billiard tables of different shapes, then explore the corresponding quantum wavefunctions and energy levels. Regular tables produce orderly patterns, while chaotic shapes yield more complex states, connecting classical chaos with quantum mechanics.
+
+* ✨ **Hydrogen Electron Cloud** — The atom as a probability distribution: Electrons do not travel on fixed paths around the nucleus; their states are described by wavefunctions. The electron cloud shows the probability of measuring an electron at different locations around the nucleus, with different quantum states forming different orbital shapes.
+
+* ✨ **Quantum Tunneling** — A wavefunction crossing a barrier: Even when a particle's energy is lower than a barrier's height, its wavefunction can extend into the barrier and retain a nonzero amplitude on the other side. The particle can therefore be found in a region that classical physics would consider inaccessible.
+
+* ✨ **Quantum Harmonic Oscillator** — Vibrations with quantized energy: A quantum particle attached to a spring can have only discrete energy levels, and even its lowest energy is not zero. Combining multiple levels lets the wavefunction evolve over time into a moving wave packet.
+
+* ✨ **Double-Slit Interference** — One particle at a time, stripes emerge: A quantum particle's wavefunction can include contributions from both slits at once, and these amplitudes interfere at the screen. Each particle is detected as a single point, but many detections gradually form alternating bright and dark fringes.
 
 ## 🌟 Key Features
 
